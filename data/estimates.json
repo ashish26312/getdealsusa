@@ -30,6 +30,8 @@
     {"match": "/331592714", "points": [["2026-10-26", 199], ["2026-11-12", 199]],
      "sources": ["Slickdeals 20296011 (Home Depot $199, model 3017-20-48-59-1852B, SKU 331592714, posted 2026-11-12; deal history lists Home Depot $199 frontpage on 10/26/26)"]},
     {"match": "JXJVXL847Y", "points": [["2026-10-25", 199.99], ["2026-11-18", 199.99]],
-     "sources": ["Slickdeals 20207040 (Best Buy $199.99, Shark PowerDetect Speed Ivory A1121, list $500, posted 2026-10-25; deal history lists Best Buy $200 on 11/18/26)"]}
+     "sources": ["Slickdeals 20207040 (Best Buy $199.99, Shark PowerDetect Speed Ivory A1121, list $500, posted 2026-10-25; deal history lists Best Buy $200 on 11/18/26)"]},
+    {"match": "/sku/6685137", "points": [["2026-10-25", 149.99]],
+     "sources": ["slickdeals.net/f/20204904 Ninja 10-Qt DualZone Smart 6-in-1 Air Fryer DZ950, Best Buy among listed retailers ($149.99 on record Oct 25, 2026; list $270)"]}
   ]
 }
