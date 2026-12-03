@@ -1,6 +1,6 @@
 {
   "_note": "Black Friday ads by store. Facts come from each store's own announcements and deal-news coverage (see sources). Highlight prices are ADVERTISED prices and are not checked on product pages like the deals in products.csv. main.start/main.end (ISO) drive the Live now / Starts / Ended badge. Edit here, then run node scripts/build-seo.mjs.",
-  "checked": "2026-12-01",
+  "checked": "2026-12-03",
   "stores": [
     {
       "store": "Walmart", "slug": "walmart",
@@ -11,7 +11,7 @@
       "events": [
         {"name": "Early Black Friday Deals", "dates": "Nov 12–15", "note": "Ended"},
         {"name": "Black Friday Deals", "dates": "Nov 23–29", "note": "Ended"},
-        {"name": "Cyber Monday", "dates": "Nov 30–Dec 2", "note": "Online only at Walmart.com, starts 12:01 a.m. ET Nov 30"}
+        {"name": "Cyber Monday", "dates": "Nov 30–Dec 2", "note": "Ended"}
       ],
       "highlights": [
         {"item": "Apple AirPods Pro 3", "price": "$149", "was": "$249"},
@@ -39,7 +39,7 @@
         {"name": "GiftCard giveaway", "dates": "Nov 27", "note": "Ended"},
         {"name": "Cyber Monday (online)", "dates": "Nov 30", "note": "Ended"},
         {"name": "Cyber Week", "dates": "Nov 30–Dec 6", "note": "Up to 50% off tech, toys and apparel"},
-        {"name": "Target Plus deals", "dates": "Dec 1–2", "note": "Up to 60% off Christmas trees, lighting and décor; up to 60% off select toys"},
+        {"name": "Target Plus deals", "dates": "Dec 1–2", "note": "Ended"},
         {"name": "Target Circle GiftCard offer", "dates": "Dec 5–6", "note": "10% off GiftCards, up to $50 savings"},
         {"name": "Deal of the Day & Holiday Price Match", "dates": "Through Dec 24", "note": null}
       ],
@@ -126,23 +126,23 @@
       "store": "Sam's Club", "slug": "sams-club",
       "url": "https://www.samsclub.com/",
       "link_label": "samsclub.com",
-      "main": {"name": "Countdown & Black Friday Preview", "start": "2026-11-15T00:00:00-06:00", "end": "2026-11-29T23:59:00-06:00"},
+      "main": {"name": "December Instant Savings", "start": "2026-12-02T07:00:00-06:00", "end": "2026-12-29T23:59:00-06:00"},
       "thanksgiving": "Closed", "bf_hours": "Plus members 8 a.m.; everyone 10 a.m.–8 p.m. on Nov 27 (varies by club)",
       "events": [
         {"name": "Instant Savings", "dates": "Oct 28–Nov 29", "note": "Ended"},
         {"name": "Countdown to Black Friday", "dates": "Nov 15–25", "note": "Ended"},
         {"name": "Black Friday Preview", "dates": "Nov 26–29", "note": "Ended"},
-        {"name": "Nex Playground offer", "dates": "Nov 19–Dec 1", "note": null}
+        {"name": "Nex Playground offer", "dates": "Nov 19–Dec 1", "note": "Ended"},
+        {"name": "December Instant Savings", "dates": "Dec 2–29", "note": "Online from 12:01 a.m. ET, in clubs from 7 a.m. Dec 2; some deals run into January"}
       ],
       "highlights": [
-        {"item": "Nex Playground", "price": "$209", "was": null},
-        {"item": "KitchenAid 7-qt stand mixer", "price": "$329", "was": "$429"},
-        {"item": "Samsung 55\" M70H Mini LED TV", "price": "$297.99", "was": "$347.99"},
-        {"item": "Samsung 65\" M80H Mini LED TV", "price": "$497.99", "was": null},
-        {"item": "Samsung 75\" U7900HD TV", "price": "$399", "was": null},
-        {"item": "Member's Mark Deluxe Modern Kitchen Playset", "price": "$129.98", "was": "Save $50"}
+        {"item": "De’Longhi Magnifica Evo Next espresso machine", "price": "$649", "was": "$999"},
+        {"item": "VIZIO 85\" Quantum Series 4K QLED Smart TV", "price": "$498", "was": "$698"},
+        {"item": "Canon EOS R100 mirrorless camera kit", "price": "$699", "was": "$929"},
+        {"item": "Bose QuietComfort Wireless Headphones", "price": "$169", "was": "$329"},
+        {"item": "Oral-B iO Series 2 electric toothbrush (2-pack)", "price": "$74.97", "was": "$99.97"}
       ],
-      "sources": [["9to5Toys", "https://9to5toys.com/2026/10/26/sams-club-november-doorbuster-ad-black-friday/"], ["Slickdeals", "https://daily.slickdeals.net/?p=227755"], ["DealNews", "https://www.dealnews.com/features/sams-club/holiday-hours/"]]
+      "sources": [["Sam’s Club", "https://www.samsclub.com/b/instant-savings/15660127"], ["9to5Toys", "https://9to5toys.com/2026/10/26/sams-club-november-doorbuster-ad-black-friday/"], ["DealNews", "https://www.dealnews.com/features/sams-club/holiday-hours/"]]
     },
     {
       "store": "BJ's Wholesale", "slug": "bjs",
@@ -152,10 +152,20 @@
       "thanksgiving": "Closed", "bf_hours": "7 a.m.–10 p.m. on Nov 27",
       "events": [
         {"name": "Early Black Friday", "dates": "From Oct 23", "note": "Ended"},
-        {"name": "Black Friday Deals", "dates": "Through Nov 30", "note": "Ended"}
+        {"name": "Black Friday Deals", "dates": "Through Nov 30", "note": "Ended"},
+        {"name": "Cyber Week Deals", "dates": "Now", "note": "Up to 45% off; free same-day delivery on $200+ orders"},
+        {"name": "Toy rewards", "dates": "Through Dec 24", "note": "10% rewards on all toys"}
       ],
-      "highlights": [],
-      "sources": [["DealNews", "https://www.dealnews.com/BJs-Wholesale-Club-Black-Friday-Deals-Up-to-60-off-free-shipping-on-select-items/22406646.html"], ["BJ's", "https://www.bjs.com/info/holiday-hours"]]
+      "highlights": [
+        {"item": "Samsung 75\" M80HD Mini LED TV", "price": "$797.99", "was": "$1,199.99"},
+        {"item": "Hisense 55\" QD65SR 4K TV", "price": "$269.99", "was": "$379.99"},
+        {"item": "Apple iPad Pro 11\" (M5, 256GB)", "price": "$1,049.99", "was": "$1,179.99"},
+        {"item": "Samsung Galaxy Tab S10 FE", "price": "$329.99", "was": "$529.99"},
+        {"item": "Acer Aspire Go 16\" laptop", "price": "$599.99", "was": "$879.99"},
+        {"item": "Nintendo Switch 2 bundle", "price": "$499.99", "was": "$549.99"},
+        {"item": "Harman Kardon Onyx Studio 8", "price": "$99.99", "was": "$249.99"}
+      ],
+      "sources": [["BJ’s", "https://www.bjs.com/deals/promo/black-friday/"], ["DealNews", "https://www.dealnews.com/BJs-Wholesale-Club-Black-Friday-Deals-Up-to-60-off-free-shipping-on-select-items/22406646.html"], ["BJ's", "https://www.bjs.com/info/holiday-hours"]]
     },
     {
       "store": "Home Depot", "slug": "home-depot",
@@ -167,7 +177,7 @@
         {"name": "Black Friday Savings Event", "dates": "Nov 5–25", "note": "Ended"},
         {"name": "Appliance deals", "dates": "From Nov 26", "note": "Online"},
         {"name": "Black Friday Doorbusters", "dates": "Nov 27", "note": "Ended"},
-        {"name": "Cyber Monday", "dates": "From Nov 30", "note": null}
+        {"name": "Cyber Monday", "dates": "Nov 30–Dec 2", "note": "Ended"}
       ],
       "highlights": [
         {"item": "6.5-ft LED pre-lit artificial Christmas tree", "price": "$49.98", "was": null},
@@ -325,14 +335,14 @@
       ],
       "highlights": [
         {"item": "Dell 15 Laptop (Core 7, 16GB)", "price": "$749.99", "was": "$1,099.99"},
+        {"item": "Dell 14S Laptop", "price": "$499.99", "was": "$749.99"},
         {"item": "Dell 16 Plus Laptop", "price": "$999.99", "was": "$1,629.99"},
-        {"item": "XPS 13 Laptop", "price": "$1,499.99", "was": "$2,199.99"},
+        {"item": "XPS 13 Laptop", "price": "$899.99", "was": "$1,599.99"},
         {"item": "Alienware 16 Aurora Laptop (RTX 5050)", "price": "$1,399.99", "was": "$2,249.99"},
         {"item": "Alienware 32 4K QD-OLED Monitor (AW3225QF)", "price": "$699.99", "was": "$999.99"},
-        {"item": "Dell S 27 4K USB-C Monitor (S2725QC)", "price": "$249.99", "was": "$349.99"},
-        {"item": "Alienware Aurora gaming desktop (Core Ultra 9, RTX 5080)", "price": "$4,479.99", "was": "$5,479.99"}
+        {"item": "Alienware Aurora gaming desktop (RTX 5080)", "price": "$4,691.99", "was": "$5,291.99"}
       ],
-      "sources": [["Dell", "https://www.dell.com/en-us/shop/black-friday-deals"], ["Dell (Cyber Monday)", "https://www.dell.com/en-us/shop/cyber-monday-deals"], ["Tom's Hardware", "https://www.tomshardware.com/news/dell-alienware-black-friday-deals"]]
+      "sources": [["Dell (Deals)", "https://www.dell.com/en-us/shop/deals"], ["Dell (Cyber Monday)", "https://www.dell.com/en-us/shop/cyber-monday-deals"], ["Dell", "https://www.dell.com/en-us/shop/black-friday-deals"]]
     },
     {
       "store": "Apple", "slug": "apple",
@@ -365,7 +375,7 @@
         {"name": "Nordstrom Black Friday sale", "dates": "From Nov 19", "note": "Items tagged 'Black Friday Deal'; free shipping and returns"},
         {"name": "Nordstrom Rack Black Friday", "dates": "Live now", "note": "Up to 75% off; extra 25% off select jewelry and watches through Dec 1"},
         {"name": "Nordstrom Rack Cyber Monday deals", "dates": "Live now; gift card promo through Dec 1", "note": "Up to 70% off designer deals; extra 40% off select UGG, Nike and Marc Jacobs; free shipping over $89"},
-        {"name": "Nordstrom Cyber Sale", "dates": "Through Dec 1", "note": "Up to 65% off gift-worthy deals"}
+        {"name": "Nordstrom Cyber Sale", "dates": "Through Dec 1", "note": "Ended"}
       ],
       "highlights": [
         {"item": "Nordstrom cashmere crewneck sweater (women's)", "price": "$99.90", "was": "$169"},
@@ -394,12 +404,12 @@
         {"name": "Big Holiday Beauty Sale", "dates": "Nov 29 – Dec 24", "note": "Rotating weekly deals: Nov 29–Dec 5, Dec 6–12, Dec 13–24"}
       ],
       "highlights": [
-        {"item": "T3 Aire 360 Ceramic Air Styler (through Dec 5)", "price": "$50 off", "was": null},
-        {"item": "BaBylissPRO select hair tools (through Dec 5)", "price": "30% off", "was": null},
+        {"item": "T3 Aire 360 Ceramic Air Styler (through Dec 24)", "price": "$50 off", "was": null},
+        {"item": "BaBylissPRO select hair tools (through Dec 24)", "price": "30% off", "was": null},
         {"item": "Makeup incl. Tarte and Live Tinted (through Dec 5)", "price": "Up to 40% off", "was": null},
         {"item": "Dolce&Gabbana select fragrances (through Dec 5)", "price": "30% off", "was": null},
-        {"item": "Benefit Cosmetics minis (through Dec 24)", "price": "3 for $30", "was": null},
-        {"item": "JoyBright Daisy Delight Beauty Box (through Dec 24)", "price": "$19.99", "was": null},
+        {"item": "Benefit Cosmetics minis (through Dec 5)", "price": "3 for $30", "was": null},
+        {"item": "JoyBright Daisy Delight Beauty Box (through Dec 5)", "price": "$19.99", "was": null},
         {"item": "Dyson select hair tools (Dec 6–12)", "price": "Up to $130 off", "was": null},
         {"item": "Lancôme select products (Dec 6–12)", "price": "50% off", "was": null}
       ],
@@ -435,18 +445,21 @@
         {"name": "REI Holiday Sale", "dates": "Nov 13–23", "note": "Ended"},
         {"name": "Closed on Black Friday", "dates": "Nov 27", "note": "Online orders processed from Nov 28"},
         {"name": "REI Cyber Week Sale", "dates": "Nov 28–Dec 7", "note": "Up to 40% off at REI Outlet; free standard shipping, no minimum"},
-        {"name": "Member REI Outlet code CYBER26", "dates": "Through Nov 30", "note": "Ended"}
+        {"name": "Member REI Outlet code CYBER26", "dates": "Through Nov 30", "note": "Ended"},
+        {"name": "REI Outlet flash deals", "dates": "Dec 1–3", "note": "Up to 60% off"},
+        {"name": "Member Intrepid Travel trips", "dates": "Nov 28 – Dec 31", "note": "20% off REI-exclusive Intrepid Travel trips for Co-op members"}
       ],
       "highlights": [
         {"item": "REI Outlet top brands", "price": "Up to 40% off", "was": null},
         {"item": "All Vuori clothing and headwear", "price": "20% off", "was": null},
-        {"item": "Select Smith snow helmets and goggles", "price": "20% off", "was": null},
+        {"item": "Smith 4D MAG ChromaPop snow goggles", "price": "$261", "was": "$348"},
         {"item": "All KEEN footwear (through Dec 7)", "price": "25% off", "was": null},
         {"item": "All Danner footwear (through Dec 4)", "price": "25% off", "was": null},
         {"item": "Fjallraven Nuuk Insulated Parka (men's)", "price": "$374.49", "was": "$535"},
-        {"item": "Smartwool Classic Thermal Merino Crew base layer", "price": "$93.69", "was": "$125"}
+        {"item": "Smartwool Classic Thermal Merino Crew base layer", "price": "$93.69", "was": "$125"},
+        {"item": "KEEN Hightrail Mid Waterproof hiking boots (men’s)", "price": "$80", "was": "$160"}
       ],
-      "sources": [["REI", "https://www.rei.com/newsroom/article/rei-co-op-continues-to-opt-outside-on-black-friday"], ["REI", "https://www.rei.com/s/cyber-monday-deals"], ["Halfway Anywhere", "https://www.halfwayanywhere.com/gear/rei-holiday-sales-guide-2026/"]]
+      "sources": [["REI", "https://www.rei.com/newsroom/article/rei-co-op-continues-to-opt-outside-on-black-friday"], ["REI", "https://www.rei.com/s/cyber-monday-deals"], ["Outside", "https://www.outsideonline.com/outdoor-gear/gear-news/best-rei-cyber-week-deals-outdoor-gear-2026/"]]
     },
     {
       "store": "Wayfair", "slug": "wayfair",
@@ -476,8 +489,8 @@
       "main": {"name": "Black Friday", "start": "2026-11-23T00:00:00-05:00", "end": "2026-12-01T23:59:00-05:00"},
       "thanksgiving": "Closed", "bf_hours": null,
       "events": [
-        {"name": "Black Friday", "dates": "From Nov 23", "note": "50–60% off everything + extra 20% off orders of $100+ (exclusions apply); runs through Dec 1"},
-        {"name": "Cyber Monday deals", "dates": "Nov 28 – Dec 1", "note": "Site banner says deals run through Dec 1"},
+        {"name": "Black Friday", "dates": "From Nov 23", "note": "Ended"},
+        {"name": "Cyber Monday deals", "dates": "Nov 28 – Dec 1", "note": "Ended"},
         {"name": "Today-only tee deal", "dates": "Nov 29 (today only)", "note": "Ended"}
       ],
       "highlights": [
@@ -545,7 +558,7 @@
       "events": [
         {"name": "HP Cyber Monday Sale (HP Store)", "dates": "Nov 29 – Dec 5", "note": "Up to 73% off select products; free shipping storewide"},
         {"name": "PC coupons GRAVY25 / STUFFED50 / FEAST100", "dates": "Through Dec 5", "note": "$25 off PCs $650+, $50 off $1,200+, $100 off $1,600+ (many SKUs excluded)"},
-        {"name": "PCSAVER coupons", "dates": "Nov 23 – Dec 1", "note": "Ends Dec 1"}
+        {"name": "PCSAVER coupons", "dates": "Nov 23 – Dec 1", "note": "Ended"}
       ],
       "highlights": [
         {"item": "Select HP products", "price": "Up to 73% off", "was": null},

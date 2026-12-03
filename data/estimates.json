@@ -32,6 +32,10 @@
     {"match": "JXJVXL847Y", "points": [["2026-10-25", 199.99], ["2026-11-18", 199.99]],
      "sources": ["Slickdeals 20207040 (Best Buy $199.99, Shark PowerDetect Speed Ivory A1121, list $500, posted 2026-10-25; deal history lists Best Buy $200 on 11/18/26)"]},
     {"match": "/sku/6685137", "points": [["2026-10-25", 149.99]],
-     "sources": ["slickdeals.net/f/20204904 Ninja 10-Qt DualZone Smart 6-in-1 Air Fryer DZ950, Best Buy among listed retailers ($149.99 on record Oct 25, 2026; list $270)"]}
+     "sources": ["slickdeals.net/f/20204904 Ninja 10-Qt DualZone Smart 6-in-1 Air Fryer DZ950, Best Buy among listed retailers ($149.99 on record Oct 25, 2026; list $270)"]},
+    {"match": "/17709163432", "points": [["2026-10-05", 47.96]],
+     "sources": ["slickdeals.net/f/20165160 LEGO Pokemon Eevee 72151 at Walmart ($47.96 + $9 Walmart Cash on record Oct 15, 2026; Slickdeals price history at Walmart: $48 on 10/05/26, 10/28/26 and 11/18/26; list $69)"]},
+    {"match": "aw2726dm", "points": [["2026-10-30", 319.99]],
+     "sources": ["mixed-news.com/en/alienware-aw2726dm-319-qd-oled-monitor-dell-deal ($319.99 at Dell on record Oct 30, 2026; Dell est. value $349.99)"]}
   ]
 }
