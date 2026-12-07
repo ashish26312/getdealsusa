@@ -1,6 +1,6 @@
 {
   "_note": "Black Friday ads by store. Facts come from each store's own announcements and deal-news coverage (see sources). Highlight prices are ADVERTISED prices and are not checked on product pages like the deals in products.csv. main.start/main.end (ISO) drive the Live now / Starts / Ended badge. Edit here, then run node scripts/build-seo.mjs.",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "stores": [
     {
       "store": "Walmart", "slug": "walmart",
@@ -29,7 +29,7 @@
       "store": "Target", "slug": "target",
       "url": "https://www.target.com/blackfriday",
       "link_label": "Target's Black Friday page",
-      "main": {"name": "Cyber Week", "start": "2026-11-30T02:00:00-06:00", "end": "2026-12-06T23:59:00-06:00"},
+      "main": {"name": "Deal of the Day & Holiday Price Match", "start": "2026-11-01T00:00:00-05:00", "end": "2026-12-24T23:59:00-06:00"},
       "thanksgiving": "Closed", "bf_hours": "Opens 6 a.m. local on Nov 27",
       "events": [
         {"name": "Early Black Friday (online)", "dates": "From Nov 18", "note": "Ended"},
@@ -38,10 +38,11 @@
         {"name": "Black Friday Weekend", "dates": "Nov 26–29", "note": "Ended"},
         {"name": "GiftCard giveaway", "dates": "Nov 27", "note": "Ended"},
         {"name": "Cyber Monday (online)", "dates": "Nov 30", "note": "Ended"},
-        {"name": "Cyber Week", "dates": "Nov 30–Dec 6", "note": "Up to 50% off tech, toys and apparel"},
+        {"name": "Cyber Week", "dates": "Nov 30–Dec 6", "note": "Ended"},
         {"name": "Target Plus deals", "dates": "Dec 1–2", "note": "Ended"},
-        {"name": "Target Circle GiftCard offer", "dates": "Dec 5–6", "note": "10% off GiftCards, up to $50 savings"},
-        {"name": "Deal of the Day & Holiday Price Match", "dates": "Through Dec 24", "note": null}
+        {"name": "Target Circle GiftCard offer", "dates": "Dec 5–6", "note": "Ended"},
+        {"name": "Deal of the Day & Holiday Price Match", "dates": "Nov 1–Dec 24", "note": "New daily deal every day; Price Match Guarantee through Dec 24"},
+        {"name": "Thursday–Saturday limited-time offers", "dates": "Most Thu–Sat through the holiday season", "note": null}
       ],
       "highlights": [
         {"item": "Apple AirPods Pro 3", "price": "$179.99", "was": "$249.99"},
@@ -57,14 +58,14 @@
       "store": "Best Buy", "slug": "best-buy",
       "url": "https://www.bestbuy.com/",
       "link_label": "bestbuy.com",
-      "main": {"name": "Cyber Week", "start": "2026-12-01T00:00:00-06:00", "end": "2026-12-06T23:59:00-06:00"},
+      "main": {"name": "Last-Minute Savings Event", "start": "2026-12-18T00:00:00-06:00", "end": "2026-12-24T23:59:00-06:00"},
       "thanksgiving": "Closed (online flash sale)", "bf_hours": "6 a.m.–10 p.m. on Nov 27",
       "events": [
         {"name": "Black Friday Sale", "dates": "Nov 19–28", "note": "Ended"},
         {"name": "Thanksgiving Flash Sale", "dates": "Nov 26", "note": "Ended"},
         {"name": "Cyber Sunday & Monday", "dates": "Nov 29–30", "note": "Ended"},
-        {"name": "Cyber Week", "dates": "Dec 1–6", "note": "Ends Dec 6 at 11:59 p.m. CT; My Best Buy Plus/Total double rewards through Dec 6"},
-        {"name": "Last-Minute Save Event", "dates": "Dec 18–24", "note": null}
+        {"name": "Cyber Week", "dates": "Dec 1–6", "note": "Ended"},
+        {"name": "Last-Minute Savings Event", "dates": "Dec 18–24", "note": null}
       ],
       "highlights": [
         {"item": "65\" LG C6 OLED evo 4K TV", "price": "$1,399.99", "was": "$2,699.99"},
@@ -76,7 +77,7 @@
         {"item": "Shark FlexStyle Air Styling & Drying System", "price": "$199.99", "was": "$329.99"},
         {"item": "KitchenAid 5.5-qt bowl-lift stand mixer", "price": "$369.99", "was": "$549.99"}
       ],
-      "sources": [["TechRadar", "https://www.techradar.com/seasonal-sales/best-buys-huge-cyber-week-sale-still-has-excellent-deals-record-low-prices-on-samsung-nintendo-lg-google-and-more"], ["Popular Science", "https://popsci.com/gear/best-buy-cyber-week-deals"], ["MacRumors", "https://macrumors.com/2026/10/27/best-buy-black-friday-plans-26/"]]
+      "sources": [["TechRadar", "https://www.techradar.com/seasonal-sales/best-buys-huge-cyber-week-sale-still-has-excellent-deals-record-low-prices-on-samsung-nintendo-lg-google-and-more"], ["Popular Science", "https://popsci.com/gear/best-buy-cyber-week-deals"], ["Digital Citizen", "https://www.digitalcitizen.life/green-monday-2026-december-14-free-shipping-day-christmas-sales-end-best-buy-target-walmart/"]]
     },
     {
       "store": "Amazon", "slug": "amazon",
@@ -111,20 +112,20 @@
         {"name": "Thanksgiving online deals", "dates": "Nov 26", "note": "Ended"},
         {"name": "Black Friday sale", "dates": "Nov 27–30", "note": "Ended"},
         {"name": "Cyber Monday (online)", "dates": "Nov 30", "note": "Ended"},
-        {"name": "Member Savings book", "dates": "Nov 16–Dec 20", "note": "Ninja and air fryer deals run through Dec 20; Oura Ring 5 bundle through Dec 6"},
+        {"name": "Member Savings book", "dates": "Nov 16–Dec 20", "note": "Ninja and air fryer deals run through Dec 20; Oura Ring 5 bundle ended Dec 6"},
         {"name": "Holiday Savings", "dates": "Dec 5–24", "note": "In warehouse through Dec 24, online through Dec 25"}
       ],
       "highlights": [
         {"item": "Ninja Luxe Café Pro Series espresso machine", "price": "$499.99", "was": "$629.99"},
-        {"item": "Oura Ring 5 bundle (Silver or Black)", "price": "$299.99", "was": null},
+        {"item": "Bose SoundLink Home Bluetooth speaker", "price": "$99.99", "was": "$179.99"},
         {"item": "Ninja SLUSHi MAX frozen drink maker", "price": "$239.99", "was": null},
         {"item": "Ninja Flip toaster oven", "price": "$139.99", "was": null},
-        {"item": "Gourmia 9-qt basket air fryer", "price": "$44.99", "was": null},
+        {"item": "Gourmia 9-qt basket air fryer", "price": "$44.99", "was": "$59.99"},
         {"item": "KitchenAid 6-qt bowl-lift stand mixer", "price": "$319.99", "was": "Save $80"},
         {"item": "Lenovo IdeaPad 5i 2-in-1 15.3\"", "price": "$999.99", "was": "Save $300"},
         {"item": "HP OmniBook 3 14\" Copilot+ PC", "price": "$599.99", "was": "Save $200"}
       ],
-      "sources": [["Costco", "https://www.costco.com/o/-/holiday-savings"], ["9to5Toys", "https://9to5toys.com/?p=1238879"], ["Costco Guides", "https://costcoguides.com/costco-holiday-ad/"]]
+      "sources": [["Costco", "https://www.costco.com/o/-/holiday-savings"], ["Costco Guides", "https://costcoguides.com/costco-holiday-ad/"], ["FinanceBuzz", "https://financebuzz.com/news/costco-deals-hitting-shelves-december-2026"]]
     },
     {
       "store": "Sam's Club", "slug": "sams-club",
@@ -182,7 +183,7 @@
         {"name": "Appliance deals", "dates": "From Nov 26", "note": "Online"},
         {"name": "Black Friday Doorbusters", "dates": "Nov 27", "note": "Ended"},
         {"name": "Cyber Monday", "dates": "Nov 30–Dec 2", "note": "Ended"},
-        {"name": "Cyber Sale", "dates": "Through Dec 6", "note": "Up to 50% off"}
+        {"name": "Cyber Sale", "dates": "Through Dec 6", "note": "Ended"}
       ],
       "highlights": [
         {"item": "Milwaukee M18 FUEL Hackzall with 5.0Ah battery", "price": "$199", "was": "$359"},
@@ -248,12 +249,13 @@
       "store": "Macy's", "slug": "macys",
       "url": "https://www.macys.com/s/guides/black-friday-at-macys/",
       "link_label": "Macy's Black Friday guide",
-      "main": {"name": "Cyber Monday", "start": "2026-11-29T00:00:00-05:00", "end": "2026-11-30T23:59:00-05:00"},
+      "main": {"name": "Friends & Family Sale", "start": "2026-12-01T00:00:00-05:00", "end": "2026-12-10T23:59:00-05:00"},
       "thanksgiving": "Not announced", "bf_hours": "6 a.m.–10 p.m. (varies by store)",
       "events": [
         {"name": "Black Friday deals", "dates": "Nov 6–28", "note": "Ended"},
         {"name": "In-store tote bonus", "dates": "Nov 27–28", "note": "Ended"},
-        {"name": "Cyber Monday", "dates": "Nov 29–30", "note": "Ended"}
+        {"name": "Cyber Monday", "dates": "Nov 29–30", "note": "Ended"},
+        {"name": "Friends & Family Sale", "dates": "Dec 1–10", "note": "Up to 30% off with code FRIEND; $20 Star Money per $100 spent"}
       ],
       "highlights": [
         {"item": "Comforter sets", "price": "From $21.99", "was": "$80–$100"},
@@ -262,7 +264,7 @@
         {"item": "Men's and women's sweaters", "price": "From $19.99", "was": "$44.50–$129"},
         {"item": "Men's cashmere", "price": "From $69.99", "was": "$199–$300"}
       ],
-      "sources": [["Macy's", "https://www.macys.com/s/guides/black-friday-at-macys/"], ["Pirates & Princesses", "https://piratesandprincesses.net/macys-black-friday-2026-deals-are-live-whats-on-sale-now/"], ["The Krazy Coupon Lady", "https://thekrazycouponlady.com/tips/store-hacks/macys-cyber-monday"]]
+      "sources": [["Pirates & Princesses", "https://piratesandprincesses.net/macys-black-friday-2026-deals-are-live-whats-on-sale-now/"], ["The Krazy Coupon Lady", "https://thekrazycouponlady.com/tips/store-hacks/macys-cyber-monday"], ["The Krazy Coupon Lady (Friends & Family)", "https://thekrazycouponlady.com/tips/store-hacks/macys-friends-and-family-sale"]]
     },
     {
       "store": "JCPenney", "slug": "jcpenney",
@@ -287,11 +289,11 @@
       "store": "Dick's Sporting Goods", "slug": "dicks",
       "url": "https://www.dickssportinggoods.com/f/black-friday-cyber-week-gifts",
       "link_label": "Dick's Black Friday page",
-      "main": {"name": "Black Friday deals", "start": "2026-11-22T00:00:00-05:00", "end": "2026-12-05T23:59:00-05:00"},
+      "main": {"name": "DICK'S Deal Days", "start": "2026-12-06T00:00:00-05:00", "end": "2026-12-11T23:59:00-05:00"},
       "thanksgiving": "Closed", "bf_hours": "Opens 6 a.m. local on Nov 27",
       "events": [
-        {"name": "Black Friday deals", "dates": "Nov 22–Dec 5", "note": "While supplies last"},
-        {"name": "DICK'S Deal Days", "dates": "Dec 6–11", "note": "Online and in the app"}
+        {"name": "Black Friday deals", "dates": "Nov 22–Dec 5", "note": "Ended"},
+        {"name": "DICK'S Deal Days", "dates": "Dec 6–11", "note": "Online and in the app; exclusive offers for ScoreCard members and app users"}
       ],
       "highlights": [
         {"item": "DSG Classic Fleece (men's and women's)", "price": "$29.98", "was": null},
@@ -300,19 +302,21 @@
         {"item": "Select Nike apparel and footwear", "price": "Up to 30% off", "was": null},
         {"item": "Select NCAA hoodies and quarter-zips", "price": "50% off", "was": null}
       ],
-      "sources": [["Dick's Sporting Goods", "https://finviz.com/news/420170/dicks-sporting-goods-announces-2026-holiday-deals-gift-shop-and-black-friday-hours"]]
+      "sources": [["Dick's Sporting Goods", "https://finviz.com/news/420170/dicks-sporting-goods-announces-2026-holiday-deals-gift-shop-and-black-friday-hours"], ["Dick's Sporting Goods (release)", "https://s205.q4cdn.com/510074553/files/doc_news/DICKS-Sporting-Goods-Announces-2026-Holiday-Deals-Gift-Shop-and-Black-Friday-Hours-2026.pdf"]]
     },
     {
       "store": "Academy Sports + Outdoors", "slug": "academy",
       "url": "https://www.academy.com/c/shops/black-friday",
       "link_label": "Academy's Black Friday page",
-      "main": {"name": "Cyber Week", "start": "2026-11-29T00:00:00-06:00", "end": "2026-12-06T23:59:00-06:00"},
+      "main": {"name": "25 Days of Fun", "start": "2026-12-01T00:00:00-06:00", "end": "2026-12-25T23:59:00-06:00"},
       "thanksgiving": "Closed (online deals)", "bf_hours": "5 a.m.–11 p.m. on Nov 27",
       "events": [
         {"name": "Black Friday Starts Now", "dates": "Nov 19–25", "note": "Ended"},
         {"name": "Black Friday Doorbusters", "dates": "Nov 26–28", "note": "Ended"},
         {"name": "Line-Up to Win", "dates": "Nov 27–29", "note": "Ended"},
-        {"name": "Cyber Week", "dates": "Nov 29–Dec 6", "note": "Cyber Monday online event starts Nov 30; 30% off full-priced clothes and shoes, 20% off full-priced sports and outdoor (firearms, ammo excluded)"}
+        {"name": "Cyber Week", "dates": "Nov 29–Dec 6", "note": "Ended"},
+        {"name": "25 Days of Fun", "dates": "Dec 1–25", "note": "myAcademy Rewards members, in the Academy app"},
+        {"name": "Last-Minute Holiday Shopping", "dates": "Dec 17–25", "note": "Same-day delivery and last-minute gifts"}
       ],
       "highlights": [
         {"item": "adidas Men's Cloudfoam Comfy running shoes", "price": "$45.49", "was": "$64.99"},
@@ -334,7 +338,7 @@
       "thanksgiving": "Online only", "bf_hours": null,
       "events": [
         {"name": "Black Friday Deals", "dates": "Ended", "note": "Superseded by Cyber Monday deals"},
-        {"name": "Cyber Monday Deals", "dates": "Live now (Cyber Week)", "note": "2X Dell Rewards (6% back) on all products through Dec 6"},
+        {"name": "Cyber Monday Deals", "dates": "Nov 30 – Dec 6", "note": "Ended"},
         {"name": "Dell Rewards early access", "dates": "Ended", "note": "3X Dell Rewards"},
         {"name": "Holiday price guarantee", "dates": "Purchases Nov 1–Dec 29", "note": "Extended returns to Jan 15, 2027"}
       ],
@@ -406,7 +410,8 @@
         {"name": "Thanksgiving wave (online only)", "dates": "Nov 26 (12:01 a.m. CT)", "note": "Ended"},
         {"name": "Black Friday wave", "dates": "Nov 27 (online 12:01 a.m. CT; stores 6 a.m.)", "note": "Ended"},
         {"name": "Cyber Monday (online)", "dates": "Nov 29–Dec 1", "note": "Ended"},
-        {"name": "Big Holiday Beauty Sale", "dates": "Nov 29 – Dec 24", "note": "Rotating weekly deals: Nov 29–Dec 5, Dec 6–12, Dec 13–24"}
+        {"name": "Big Holiday Beauty Sale", "dates": "Nov 29 – Dec 24", "note": "Rotating weekly deals: Nov 29–Dec 5, Dec 6–12, Dec 13–24"},
+        {"name": "Free same-day delivery", "dates": "Through Dec 31", "note": "On select orders $35+"}
       ],
       "highlights": [
         {"item": "Dyson select hair tools (Dec 6–12)", "price": "Up to $130 off", "was": null},
@@ -415,8 +420,8 @@
         {"item": "Kits incl. TULA and Kopari Beauty (Dec 6–12)", "price": "Up to 50% off", "was": null},
         {"item": "Shark FlexStyle IonCurl styling system (Dec 13–24)", "price": "$249.99", "was": null},
         {"item": "Urban Decay palettes (Dec 13–24)", "price": "50% off", "was": null},
-        {"item": "Benefit Cosmetics minis (through Dec 24)", "price": "3 for $30", "was": null},
-        {"item": "JoyBright Daisy Delight Beauty Box (through Dec 24)", "price": "$19.99", "was": null}
+        {"item": "Benefit Cosmetics minis (through Dec 12)", "price": "3 for $30", "was": null},
+        {"item": "JoyBright Daisy Delight Beauty Box (through Dec 12)", "price": "$19.99", "was": null}
       ],
       "sources": [["Ulta Beauty", "https://www.ulta.com/blackfriday"], ["Good Morning America", "https://goodmorningamerica.com/shop/story/ulta-black-friday-deals-2026-137576326"], ["Ulta Beauty", "https://www.ulta.com/promotion/big-holiday-beauty-sale"]]
     },
@@ -456,7 +461,8 @@
         {"name": "Member REI Outlet code CYBER26", "dates": "Through Nov 30", "note": "Ended"},
         {"name": "REI Outlet flash deals", "dates": "Dec 1–7", "note": "Up to 60% off selected REI Outlet items (originally Dec 1–3; REI's deals page now says through Dec 7)"},
         {"name": "Member Intrepid Travel trips", "dates": "Nov 28 – Dec 31", "note": "20% off REI-exclusive Intrepid Travel trips for Co-op members"},
-        {"name": "New member offer", "dates": "Nov 24, 2026 – Jan 4, 2027", "note": "Join, spend $50, get $30 toward a future purchase"}
+        {"name": "New member offer", "dates": "Nov 24, 2026 – Jan 4, 2027", "note": "Join, spend $50, get $30 toward a future purchase"},
+        {"name": "Garmin deals", "dates": "Through Dec 28", "note": "Selected Garmin products stay on sale after Cyber Week"}
       ],
       "highlights": [
         {"item": "REI Outlet top brands", "price": "Up to 40% off", "was": null},
@@ -468,7 +474,7 @@
         {"item": "Smartwool Classic Thermal Merino Crew base layer", "price": "$93.69", "was": "$125"},
         {"item": "KEEN Hightrail Mid Waterproof hiking boots (men’s)", "price": "$80", "was": "$160"}
       ],
-      "sources": [["REI", "https://www.rei.com/newsroom/article/rei-co-op-announces-cyber-week-deals-running-nov-28-dec-7"], ["REI", "https://www.rei.com/s/cyber-monday-deals"], ["Outside", "https://www.outsideonline.com/outdoor-gear/gear-news/best-rei-cyber-week-deals-outdoor-gear-2026/"]]
+      "sources": [["REI", "https://www.rei.com/s/cyber-monday-deals"], ["Outside", "https://www.outsideonline.com/outdoor-gear/gear-news/best-rei-cyber-week-deals-outdoor-gear-2026/"], ["Halfway Anywhere", "https://www.halfwayanywhere.com/gear/rei-holiday-sales-guide-2026/"]]
     },
     {
       "store": "Wayfair", "slug": "wayfair",
@@ -525,19 +531,20 @@
         {"name": "Black Friday on Samsung.com", "dates": "Nov 2–30", "note": "Ended"},
         {"name": "PayPal offer", "dates": "Nov 16–30", "note": "Ended"},
         {"name": "Galaxy S26 Ultra, Z Fold8 and Z Flip8 offers", "dates": "Nov 16–26", "note": "Ended"},
-        {"name": "Samsung Cyber Week", "dates": "Nov 30 – Dec 7", "note": "Extra $100 off two or more Bespoke products; free 7-piece Our Place cookware set with eligible appliance; free shipping"}
+        {"name": "Samsung Cyber Week", "dates": "Nov 30 – Dec 7", "note": "Extra $100 off two or more Bespoke products; free 7-piece Our Place cookware set with eligible appliance; free shipping"},
+        {"name": "Galaxy Z Fold8 offer", "dates": "Through Dec 13", "note": "256GB unlocked $1,599.99 (was $1,899.99) on Samsung.com"}
       ],
       "highlights": [
+        {"item": "Galaxy Z Fold8 256GB (unlocked)", "price": "$1,599.99", "was": "$1,899.99"},
         {"item": "77\" OLED S95H 4K TV", "price": "$3,499.99", "was": "$4,499.99"},
         {"item": "Bespoke AI 4-Door French Door Beverage Center", "price": "$2,199", "was": "$3,399"},
         {"item": "The Frame TVs", "price": "Up to $700 off", "was": null},
         {"item": "Neo QLED TVs", "price": "Up to $1,400 off", "was": null},
-        {"item": "Galaxy S26 Ultra", "price": "$400 off (no trade-in) or up to $720 trade-in credit", "was": null},
         {"item": "Galaxy S26 Ultra + Galaxy Buds4 Pro bundle", "price": "Save $174.99", "was": null},
         {"item": "Galaxy Book6 Pro", "price": "$500 off (no trade-in)", "was": null},
         {"item": "Galaxy Buds4 Pro", "price": "$70 off", "was": null}
       ],
-      "sources": [["MacRumors", "https://www.macrumors.com/2026/11/11/samsung-early-black-friday/"], ["Samsung", "https://www.samsung.com/us/offer/cyber-week/"], ["dealnews", "https://www.dealnews.com/Samsung-Cyber-Week-Sale-Up-to-35-off-up-to-extra-800-off-w-trade-ins-free-shipping/22449354.html"]]
+      "sources": [["Samsung", "https://www.samsung.com/us/offer/cyber-week/"], ["dealnews", "https://www.dealnews.com/Samsung-Cyber-Week-Sale-Up-to-35-off-up-to-extra-800-off-w-trade-ins-free-shipping/22458578.html"], ["SammyGuru", "https://sammyguru.com/cyber-monday-is-over-but-you-can-still-save-on-these-samsung-deals/"]]
     },
     {
       "store": "Lululemon", "slug": "lululemon",
@@ -546,8 +553,8 @@
       "main": {"name": "Black Friday sale", "start": "2026-11-17T00:00:00-08:00", "end": "2026-11-30T23:59:00-08:00"},
       "thanksgiving": "Not announced", "bf_hours": null,
       "events": [
-        {"name": "Member Early Access (app only)", "dates": "Nov 17", "note": "Ended; sale now open to all"},
-        {"name": "Black Friday sale", "dates": "Live now", "note": "Markdowns in We Made Too Much; end date not announced; sale items final sale for non-members"}
+        {"name": "Member Early Access (app only)", "dates": "Nov 17", "note": "Ended"},
+        {"name": "Black Friday / Cyber Monday sale", "dates": "Nov 17 – 30", "note": "Ended"}
       ],
       "highlights": [
         {"item": "Align High-Rise Crop Leggings 23\"", "price": "$59", "was": "$98"},
@@ -558,28 +565,31 @@
         {"item": "Mini Everywhere Belt Bag Keychain", "price": "$9", "was": "$18"},
         {"item": "Unisex Power Stride Crew Socks", "price": "$9", "was": "$18"}
       ],
-      "sources": [["TODAY", "https://www.today.com/shop/lululemon-black-friday-sale-2026-rcna607526"], ["PageCrawl", "https://pagecrawl.io/blog/lululemon-black-friday-deal-alerts"]]
+      "sources": [["TODAY", "https://www.today.com/shop/best-lululemon-cyber-monday-deals-2026-rcna607526"], ["NBC Select", "https://www.nbcnews.com/select/shopping/lululemon-cyber-monday-sale-rcna612044"], ["PageCrawl", "https://pagecrawl.io/blog/lululemon-black-friday-deal-alerts"]]
     },
     {
       "store": "HP", "slug": "hp",
-      "url": "https://www.hp.com/us-en/shop/slp/cyber-sale",
-      "link_label": "HP's Cyber Monday Sale page",
-      "main": {"name": "Cyber Monday Sale", "start": "2026-11-29T00:00:00-08:00", "end": "2026-12-05T23:59:00-08:00"},
+      "url": "https://www.hp.com/us-en/shop/cv/coupons-promo",
+      "link_label": "HP's Coupons & Promotions page",
+      "main": {"name": "Holiday savings (code HOLIDAY25)", "start": "2026-12-06T00:00:00-08:00", "end": "2026-12-12T23:59:00-08:00"},
       "thanksgiving": "Not announced", "bf_hours": null,
       "events": [
-        {"name": "HP Cyber Monday Sale (HP Store)", "dates": "Nov 29 – Dec 5", "note": "Up to 73% off select products; free shipping storewide"},
-        {"name": "PC coupons GRAVY25 / STUFFED50 / FEAST100", "dates": "Through Dec 5", "note": "$25 off PCs $650+, $50 off $1,200+, $100 off $1,600+ (many SKUs excluded)"},
-        {"name": "PCSAVER coupons", "dates": "Nov 23 – Dec 1", "note": "Ended"}
+        {"name": "HP Cyber Monday Sale (HP Store)", "dates": "Nov 29 – Dec 5", "note": "Ended"},
+        {"name": "PC coupons GRAVY25 / STUFFED50 / FEAST100", "dates": "Through Dec 5", "note": "Ended"},
+        {"name": "PCSAVER coupons", "dates": "Nov 23 – Dec 1", "note": "Ended"},
+        {"name": "HOLIDAY25 / CHROME10 coupons", "dates": "Dec 6 – 12", "note": "25% off select consumer laptops, desktops, displays and accessories; 10% off select Chromebooks; while supplies last"},
+        {"name": "25 free Xbox games with select Windows 11 Home PCs", "dates": "Nov 2 – Dec 31", "note": "Redeem by Feb 12, 2027"},
+        {"name": "Free HyperX accessory with select gaming PCs", "dates": "Nov 1 – Jan 31, 2027", "note": "No code needed"}
       ],
       "highlights": [
-        {"item": "Select HP products", "price": "Up to 73% off", "was": null},
-        {"item": "Select monitors", "price": "Up to 61% off", "was": null},
-        {"item": "Select accessories", "price": "Up to 73% off", "was": null},
-        {"item": "HP Care Packs", "price": "Up to 40% off", "was": null},
-        {"item": "Select PCs $1,600+ (code FEAST100)", "price": "$100 off", "was": null},
-        {"item": "Select PCs $1,200+ (code STUFFED50)", "price": "$50 off", "was": null}
+        {"item": "Select consumer laptops, desktops, displays & accessories (code HOLIDAY25)", "price": "25% off", "was": null},
+        {"item": "Select Chromebooks (code CHROME10)", "price": "10% off", "was": null},
+        {"item": "OMEN 32q 31.5\" QHD 165Hz monitor (code 20OFFOMEN)", "price": "$240", "was": "$300"},
+        {"item": "Bose speakers with any HP PC purchase (through Dec 26)", "price": "15% off", "was": null},
+        {"item": "Select HP printers with a new HP laptop or desktop (through Dec 31)", "price": "Save $30", "was": null},
+        {"item": "Select HP gaming PCs", "price": "Free HyperX accessory", "was": null}
       ],
-      "sources": [["HP", "https://www.hp.com/us-en/shop/slp/cyber-sale"]]
+      "sources": [["HP", "https://www.hp.com/us-en/shop/cv/coupons-promo"], ["dealnews", "https://www.dealnews.com/s786/HP/?pf=1"], ["HP", "https://www.hp.com/us-en/shop/slp/cyber-sale"]]
     }
   ]
 }

@@ -36,6 +36,12 @@
     {"match": "/17709163432", "points": [["2026-10-05", 47.96]],
      "sources": ["slickdeals.net/f/20165160 LEGO Pokemon Eevee 72151 at Walmart ($47.96 + $9 Walmart Cash on record Oct 15, 2026; Slickdeals price history at Walmart: $48 on 10/05/26, 10/28/26 and 11/18/26; list $69)"]},
     {"match": "aw2726dm", "points": [["2026-10-30", 319.99]],
-     "sources": ["mixed-news.com/en/alienware-aw2726dm-319-qd-oled-monitor-dell-deal ($319.99 at Dell on record Oct 30, 2026; Dell est. value $349.99)"]}
+     "sources": ["mixed-news.com/en/alienware-aw2726dm-319-qd-oled-monitor-dell-deal ($319.99 at Dell on record Oct 30, 2026; Dell est. value $349.99)"]},
+    {"match": "6665037", "points": [["2026-10-08", 229.99], ["2026-10-18", 299.99]],
+     "sources": ["paydirt.gg Best Buy SKU 6665037 price history ($299.99 Sep 29–Oct 7, 2026; $229.99 Oct 8–17; $299.99 Oct 18–Nov 15; $199.99 from Nov 16)", "slickdeals.net/f/20461563 ($199.99 at Best Buy on record Dec 2, 2026; Best Buy $200 on Nov 18, 2026)"]},
+    {"match": "walmart.com/ip/628022839", "points": [["2026-10-09", 79]],
+     "sources": ["parade.com Walmart Barbie Malibu Dollhouse article ($79 on record Oct 9, 2026; was $125)"]},
+    {"match": "ID=25338057", "points": [["2026-10-10", 289.95]],
+     "sources": ["shopping.yahoo.com Le Creuset at Macy's ($289.95 on record Oct 10, 2026, was $460; still $289.95 on Nov 25, 2026)"]}
   ]
 }
