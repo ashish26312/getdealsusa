@@ -1,0 +1,27 @@
+name: Daily sign-up summary
+on:
+  schedule:
+    - cron: "0 13 * * *"   # 8am US Eastern (9am during daylight time)
+  workflow_dispatch:
+    inputs:
+      send_empty:
+        description: "Send even if nothing is new (for testing)"
+        type: boolean
+        default: false
+jobs:
+  summary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Email the owner a summary of new sign-ups
+        run: node scripts/daily-summary.mjs
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          OWNER_EMAIL: ${{ secrets.OWNER_EMAIL }}
+          MAIL_FROM: ${{ vars.MAIL_FROM }}
+          SEND_EMPTY: ${{ inputs.send_empty && '1' || '' }}
