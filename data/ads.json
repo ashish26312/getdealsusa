@@ -1,6 +1,6 @@
 {
   "_note": "Black Friday ads by store. Facts come from each store's own announcements and deal-news coverage (see sources). Highlight prices are ADVERTISED prices and are not checked on product pages like the deals in products.csv. main.start/main.end (ISO) drive the Live now / Starts / Ended badge. Edit here, then run node scripts/build-seo.mjs.",
-  "checked": "2026-12-03",
+  "checked": "2026-12-06",
   "stores": [
     {
       "store": "Walmart", "slug": "walmart",
@@ -63,20 +63,20 @@
         {"name": "Black Friday Sale", "dates": "Nov 19–28", "note": "Ended"},
         {"name": "Thanksgiving Flash Sale", "dates": "Nov 26", "note": "Ended"},
         {"name": "Cyber Sunday & Monday", "dates": "Nov 29–30", "note": "Ended"},
-        {"name": "Cyber Week", "dates": "Dec 1–6", "note": "My Best Buy Plus/Total double rewards through Dec 6"},
+        {"name": "Cyber Week", "dates": "Dec 1–6", "note": "Ends Dec 6 at 11:59 p.m. CT; My Best Buy Plus/Total double rewards through Dec 6"},
         {"name": "Last-Minute Save Event", "dates": "Dec 18–24", "note": null}
       ],
       "highlights": [
-        {"item": "LG 48\" B6 OLED TV", "price": "$699", "was": "$1,199"},
-        {"item": "Shark CryoGlow", "price": "$299", "was": "$349"},
-        {"item": "13\" MacBook Air (M5)", "price": "$1,049", "was": "$1,299"},
-        {"item": "65\" TCL S4 4K Fire TV", "price": "$229.99", "was": "Save $240"},
-        {"item": "Sony WH-1000XM5 headphones", "price": "$169", "was": "Save $229"},
-        {"item": "HP OmniBook 5 14\"", "price": "$449.99", "was": "Save $350"},
-        {"item": "Shark PowerDetect Speed cordless vacuum", "price": "$199.99", "was": "Save $300"},
-        {"item": "Samsung Galaxy S26 FE 128GB", "price": "$499.99", "was": "Save $200"}
+        {"item": "65\" LG C6 OLED evo 4K TV", "price": "$1,399.99", "was": "$2,699.99"},
+        {"item": "75\" Samsung R85H Micro RGB TV", "price": "$1,699.99", "was": "$2,799.99"},
+        {"item": "55\" Hisense U7 Mini-LED QLED TV", "price": "$599.99", "was": "$1,299.99"},
+        {"item": "Sony WH-1000XM6 headphones", "price": "$348", "was": "$458"},
+        {"item": "Nintendo Switch 2 + Mario Kart World bundle (3-mo NSO)", "price": "$499.99", "was": "$549.99"},
+        {"item": "Apple iPad (A16)", "price": "$399", "was": "$449"},
+        {"item": "Shark FlexStyle Air Styling & Drying System", "price": "$199.99", "was": "$329.99"},
+        {"item": "KitchenAid 5.5-qt bowl-lift stand mixer", "price": "$369.99", "was": "$549.99"}
       ],
-      "sources": [["MacRumors", "https://macrumors.com/2026/10/27/best-buy-black-friday-plans-26/"], ["Tom's Guide", "https://www.tomsguide.com/news/cyber-monday"], ["Digital Citizen", "https://www.digitalcitizen.life/best-buy-black-friday-2026-november-19-macbook-air-gift-card-store-hours/"]]
+      "sources": [["TechRadar", "https://www.techradar.com/seasonal-sales/best-buys-huge-cyber-week-sale-still-has-excellent-deals-record-low-prices-on-samsung-nintendo-lg-google-and-more"], ["Popular Science", "https://popsci.com/gear/best-buy-cyber-week-deals"], ["MacRumors", "https://macrumors.com/2026/10/27/best-buy-black-friday-plans-26/"]]
     },
     {
       "store": "Amazon", "slug": "amazon",
@@ -111,16 +111,20 @@
         {"name": "Thanksgiving online deals", "dates": "Nov 26", "note": "Ended"},
         {"name": "Black Friday sale", "dates": "Nov 27–30", "note": "Ended"},
         {"name": "Cyber Monday (online)", "dates": "Nov 30", "note": "Ended"},
-        {"name": "Member Savings book", "dates": "Nov 16–Dec 20", "note": "Ninja and air fryer deals run through Dec 20; Oura Ring 5 bundle through Dec 6"}
+        {"name": "Member Savings book", "dates": "Nov 16–Dec 20", "note": "Ninja and air fryer deals run through Dec 20; Oura Ring 5 bundle through Dec 6"},
+        {"name": "Holiday Savings", "dates": "Dec 5–24", "note": "In warehouse through Dec 24, online through Dec 25"}
       ],
       "highlights": [
         {"item": "Ninja Luxe Café Pro Series espresso machine", "price": "$499.99", "was": "$629.99"},
         {"item": "Oura Ring 5 bundle (Silver or Black)", "price": "$299.99", "was": null},
         {"item": "Ninja SLUSHi MAX frozen drink maker", "price": "$239.99", "was": null},
         {"item": "Ninja Flip toaster oven", "price": "$139.99", "was": null},
-        {"item": "Gourmia 9-qt basket air fryer", "price": "$44.99", "was": null}
+        {"item": "Gourmia 9-qt basket air fryer", "price": "$44.99", "was": null},
+        {"item": "KitchenAid 6-qt bowl-lift stand mixer", "price": "$319.99", "was": "Save $80"},
+        {"item": "Lenovo IdeaPad 5i 2-in-1 15.3\"", "price": "$999.99", "was": "Save $300"},
+        {"item": "HP OmniBook 3 14\" Copilot+ PC", "price": "$599.99", "was": "Save $200"}
       ],
-      "sources": [["9to5Toys", "https://9to5toys.com/?p=1238879"], ["Chowhound", "https://www.chowhound.com/2321513/black-friday-deals-you-shouldnt-miss-costco-2026/"], ["Costco Guides", "https://costcoguides.com/costco-holiday-ad/"]]
+      "sources": [["Costco", "https://www.costco.com/o/-/holiday-savings"], ["9to5Toys", "https://9to5toys.com/?p=1238879"], ["Costco Guides", "https://costcoguides.com/costco-holiday-ad/"]]
     },
     {
       "store": "Sam's Club", "slug": "sams-club",
@@ -177,19 +181,20 @@
         {"name": "Black Friday Savings Event", "dates": "Nov 5–25", "note": "Ended"},
         {"name": "Appliance deals", "dates": "From Nov 26", "note": "Online"},
         {"name": "Black Friday Doorbusters", "dates": "Nov 27", "note": "Ended"},
-        {"name": "Cyber Monday", "dates": "Nov 30–Dec 2", "note": "Ended"}
+        {"name": "Cyber Monday", "dates": "Nov 30–Dec 2", "note": "Ended"},
+        {"name": "Cyber Sale", "dates": "Through Dec 6", "note": "Up to 50% off"}
       ],
       "highlights": [
-        {"item": "6.5-ft LED pre-lit artificial Christmas tree", "price": "$49.98", "was": null},
-        {"item": "Milwaukee M18 FUEL leaf blower kit", "price": "$199", "was": "$569"},
-        {"item": "Milwaukee M12/M18 impact wrench combo kit", "price": "$299", "was": "$499"},
-        {"item": "RYOBI ONE+ 18V 6-tool combo kit", "price": "$199", "was": "$299"},
+        {"item": "Milwaukee M18 FUEL Hackzall with 5.0Ah battery", "price": "$199", "was": "$359"},
+        {"item": "DEWALT ATOMIC 20V MAX compact reciprocating saw (tool only)", "price": "$129", "was": "$179"},
+        {"item": "RYOBI USB Lithium project kit", "price": "$99", "was": "$256"},
+        {"item": "DEWALT 20V MAX brushless mini pruning chainsaw (tool only)", "price": "$79", "was": "$179"},
         {"item": "Ring Floodlight Cam Plus Wired", "price": "$89.79", "was": "$179.99"},
         {"item": "Husky 310-piece mechanics tool set", "price": "$99", "was": "$199"},
         {"item": "Samsung Bespoke 36\" French door refrigerator", "price": "$1,799", "was": "$3,199"},
         {"item": "GE 24\" built-in dishwasher", "price": "$599", "was": "$1,049"}
       ],
-      "sources": [["Home Depot", "https://corporate.homedepot.com/node/2039"], ["9to5Toys", "https://9to5toys.com/2026/10/29/official-home-depot-2026-black-friday-ad-deals/"], ["Home Depot", "https://www.homedepot.com/BlackFriday"]]
+      "sources": [["Home Depot", "https://corporate.homedepot.com/node/2039"], ["DealNews", "https://www.dealnews.com/s958/Home-Depot/22432940.html"], ["9to5Toys", "https://9to5toys.com/2026/10/29/official-home-depot-2026-black-friday-ad-deals/"]]
     },
     {
       "store": "Lowe's", "slug": "lowes",
@@ -329,7 +334,7 @@
       "thanksgiving": "Online only", "bf_hours": null,
       "events": [
         {"name": "Black Friday Deals", "dates": "Ended", "note": "Superseded by Cyber Monday deals"},
-        {"name": "Cyber Monday Deals", "dates": "Live now", "note": "2X Dell Rewards (6% back) on all products through Dec 6"},
+        {"name": "Cyber Monday Deals", "dates": "Live now (Cyber Week)", "note": "2X Dell Rewards (6% back) on all products through Dec 6"},
         {"name": "Dell Rewards early access", "dates": "Ended", "note": "3X Dell Rewards"},
         {"name": "Holiday price guarantee", "dates": "Purchases Nov 1–Dec 29", "note": "Extended returns to Jan 15, 2027"}
       ],
@@ -340,7 +345,7 @@
         {"item": "XPS 13 Laptop", "price": "$899.99", "was": "$1,599.99"},
         {"item": "Alienware 16 Aurora Laptop (RTX 5050)", "price": "$1,399.99", "was": "$2,249.99"},
         {"item": "Alienware 32 4K QD-OLED Monitor (AW3225QF)", "price": "$699.99", "was": "$999.99"},
-        {"item": "Alienware Aurora gaming desktop (RTX 5080)", "price": "$4,691.99", "was": "$5,291.99"}
+        {"item": "Alienware Aurora gaming desktop (RTX 5070)", "price": "$2,659.99", "was": "$3,229.99"}
       ],
       "sources": [["Dell (Deals)", "https://www.dell.com/en-us/shop/deals"], ["Dell (Cyber Monday)", "https://www.dell.com/en-us/shop/cyber-monday-deals"], ["Dell", "https://www.dell.com/en-us/shop/black-friday-deals"]]
     },
@@ -404,14 +409,14 @@
         {"name": "Big Holiday Beauty Sale", "dates": "Nov 29 – Dec 24", "note": "Rotating weekly deals: Nov 29–Dec 5, Dec 6–12, Dec 13–24"}
       ],
       "highlights": [
-        {"item": "T3 Aire 360 Ceramic Air Styler (through Dec 24)", "price": "$50 off", "was": null},
-        {"item": "BaBylissPRO select hair tools (through Dec 24)", "price": "30% off", "was": null},
-        {"item": "Makeup incl. Tarte and Live Tinted (through Dec 5)", "price": "Up to 40% off", "was": null},
-        {"item": "Dolce&Gabbana select fragrances (through Dec 5)", "price": "30% off", "was": null},
-        {"item": "Benefit Cosmetics minis (through Dec 5)", "price": "3 for $30", "was": null},
-        {"item": "JoyBright Daisy Delight Beauty Box (through Dec 5)", "price": "$19.99", "was": null},
         {"item": "Dyson select hair tools (Dec 6–12)", "price": "Up to $130 off", "was": null},
-        {"item": "Lancôme select products (Dec 6–12)", "price": "50% off", "was": null}
+        {"item": "Lancôme select products (Dec 6–12)", "price": "50% off", "was": null},
+        {"item": "K-Beauty incl. medicube and Dr. Althea (Dec 6–12)", "price": "Up to 40% off", "was": null},
+        {"item": "Kits incl. TULA and Kopari Beauty (Dec 6–12)", "price": "Up to 50% off", "was": null},
+        {"item": "Shark FlexStyle IonCurl styling system (Dec 13–24)", "price": "$249.99", "was": null},
+        {"item": "Urban Decay palettes (Dec 13–24)", "price": "50% off", "was": null},
+        {"item": "Benefit Cosmetics minis (through Dec 24)", "price": "3 for $30", "was": null},
+        {"item": "JoyBright Daisy Delight Beauty Box (through Dec 24)", "price": "$19.99", "was": null}
       ],
       "sources": [["Ulta Beauty", "https://www.ulta.com/blackfriday"], ["Good Morning America", "https://goodmorningamerica.com/shop/story/ulta-black-friday-deals-2026-137576326"], ["Ulta Beauty", "https://www.ulta.com/promotion/big-holiday-beauty-sale"]]
     },
@@ -427,9 +432,12 @@
         {"name": "Black Friday sale", "dates": "From Nov 26, 6 p.m. PT (reported)", "note": "Ended"},
         {"name": "One-day deals", "dates": "Nov 29 (today only)", "note": "Ended"},
         {"name": "Cyber Monday", "dates": "Nov 30", "note": "Ended"},
-        {"name": "Holiday Sale 2026", "dates": "Live now", "note": "Gift shop incl. gifts under $35 and Sephora Favorites kits; dates not published"}
+        {"name": "Holiday Sale 2026", "dates": "Live now", "note": "Gift shop incl. gifts under $35 and Sephora Favorites kits; dates not published"},
+        {"name": "Holiday Sale code BIGDEAL", "dates": "Through Dec 13", "note": "20% off one purchase plus 30% off Sephora Collection (one-time use); code GIFTNOW for free same-day delivery through Dec 24, 12 p.m. PT"}
       ],
       "highlights": [
+        {"item": "Sitewide with code BIGDEAL (through Dec 13)", "price": "20% off", "was": null},
+        {"item": "Sephora Collection with code BIGDEAL (through Dec 13)", "price": "30% off", "was": null},
         {"item": "Dyson and Shark Beauty tools", "price": "Up to 30% off", "was": null},
         {"item": "Sol de Janeiro", "price": "25% off select items", "was": null}
       ],
@@ -446,20 +454,21 @@
         {"name": "Closed on Black Friday", "dates": "Nov 27", "note": "Online orders processed from Nov 28"},
         {"name": "REI Cyber Week Sale", "dates": "Nov 28–Dec 7", "note": "Up to 40% off at REI Outlet; free standard shipping, no minimum"},
         {"name": "Member REI Outlet code CYBER26", "dates": "Through Nov 30", "note": "Ended"},
-        {"name": "REI Outlet flash deals", "dates": "Dec 1–3", "note": "Up to 60% off"},
-        {"name": "Member Intrepid Travel trips", "dates": "Nov 28 – Dec 31", "note": "20% off REI-exclusive Intrepid Travel trips for Co-op members"}
+        {"name": "REI Outlet flash deals", "dates": "Dec 1–7", "note": "Up to 60% off selected REI Outlet items (originally Dec 1–3; REI's deals page now says through Dec 7)"},
+        {"name": "Member Intrepid Travel trips", "dates": "Nov 28 – Dec 31", "note": "20% off REI-exclusive Intrepid Travel trips for Co-op members"},
+        {"name": "New member offer", "dates": "Nov 24, 2026 – Jan 4, 2027", "note": "Join, spend $50, get $30 toward a future purchase"}
       ],
       "highlights": [
         {"item": "REI Outlet top brands", "price": "Up to 40% off", "was": null},
         {"item": "All Vuori clothing and headwear", "price": "20% off", "was": null},
         {"item": "Smith 4D MAG ChromaPop snow goggles", "price": "$261", "was": "$348"},
         {"item": "All KEEN footwear (through Dec 7)", "price": "25% off", "was": null},
-        {"item": "All Danner footwear (through Dec 4)", "price": "25% off", "was": null},
+        {"item": "REI Co-op 650 Down jackets, vests and hoodies (through Dec 7)", "price": "25% off", "was": null},
         {"item": "Fjallraven Nuuk Insulated Parka (men's)", "price": "$374.49", "was": "$535"},
         {"item": "Smartwool Classic Thermal Merino Crew base layer", "price": "$93.69", "was": "$125"},
         {"item": "KEEN Hightrail Mid Waterproof hiking boots (men’s)", "price": "$80", "was": "$160"}
       ],
-      "sources": [["REI", "https://www.rei.com/newsroom/article/rei-co-op-continues-to-opt-outside-on-black-friday"], ["REI", "https://www.rei.com/s/cyber-monday-deals"], ["Outside", "https://www.outsideonline.com/outdoor-gear/gear-news/best-rei-cyber-week-deals-outdoor-gear-2026/"]]
+      "sources": [["REI", "https://www.rei.com/newsroom/article/rei-co-op-announces-cyber-week-deals-running-nov-28-dec-7"], ["REI", "https://www.rei.com/s/cyber-monday-deals"], ["Outside", "https://www.outsideonline.com/outdoor-gear/gear-news/best-rei-cyber-week-deals-outdoor-gear-2026/"]]
     },
     {
       "store": "Wayfair", "slug": "wayfair",
@@ -491,18 +500,20 @@
       "events": [
         {"name": "Black Friday", "dates": "From Nov 23", "note": "Ended"},
         {"name": "Cyber Monday deals", "dates": "Nov 28 – Dec 1", "note": "Ended"},
-        {"name": "Today-only tee deal", "dates": "Nov 29 (today only)", "note": "Ended"}
+        {"name": "Today-only tee deal", "dates": "Nov 29 (today only)", "note": "Ended"},
+        {"name": "Very Merry Gift Guide", "dates": "Live now (reported Dec 2026)", "note": "Gifts at $5, $10, $15 and $20+; end date not published"},
+        {"name": "Big Jingle Jammie Sale", "dates": "Live now (reported Dec 2026)", "note": "Up to 73% off matching family pajamas; end date not published"}
       ],
       "highlights": [
-        {"item": "Women's and men's Wow Jeans", "price": "$16", "was": null},
-        {"item": "Kids' and toddler sweaters", "price": "$10", "was": null},
-        {"item": "Kids', toddler and baby Wow Jeans", "price": "$9", "was": null},
+        {"item": "Men's hoodie (Very Merry Gift Guide)", "price": "$16.49", "was": null},
+        {"item": "Matching family pajamas (Big Jingle Jammie Sale)", "price": "Up to 73% off", "was": null},
+        {"item": "Kids' pajama set (Big Jingle Jammie Sale)", "price": "$11.09", "was": null},
         {"item": "SoSoft ribbed V-neck sweater", "price": "$14", "was": "$39.99"},
         {"item": "Medium Carrie tote bag", "price": "$14.49", "was": "$36.99"},
         {"item": "Plaid flannel pajama pant set", "price": "$24.99", "was": "$49.99"},
         {"item": "Chelsea boots", "price": "$27.49", "was": "$54.99"}
       ],
-      "sources": [["Old Navy", "https://oldnavy.gap.com/page/black-friday-cyber-monday-deals?cid=1166554"], ["TODAY", "https://www.today.com/shop/old-navy-black-friday-2026-deals-rcna608642"]]
+      "sources": [["Old Navy", "https://oldnavy.gap.com/page/black-friday-cyber-monday-deals?cid=1166554"], ["TODAY", "https://www.today.com/shop/old-navy-black-friday-2026-deals-rcna608642"], ["dealnews", "https://www.dealnews.com/s362/Old-Navy/"]]
     },
     {
       "store": "Samsung", "slug": "samsung",
