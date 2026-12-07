@@ -8,6 +8,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {INFO_PAGES,INFO_CSS,footerLinks} from './info-pages.mjs';
 import {buildAds} from './ads-pages.mjs';
+import {buildProducts} from './product-pages.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),pub=path.join(root,'public');
 const site={name:'GetDealsUSA',url:'https://getdealsusa.com',minDealsPerPage:3,...JSON.parse(await readFile(path.join(root,'data/site.json'),'utf8'))};
@@ -45,7 +46,7 @@ function shell({p,title,desc,h1,intro,list,crumbs,more}){
     {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:crumbs.map((c,i)=>({'@type':'ListItem',position:i+1,name:c[0],item:site.url+c[1]}))}];
   const li=d=>`<li class="d">${d.url?`<a class="im" href="${esc(d.url)}" ${outbound}>`:'<span class="im">'}${d.image?`<img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy" width="96" height="96">`:''}${d.url?'</a>':'</span>'}
 <div><h3>${esc(d.title)}</h3><p class="st">${esc(d.store)}</p><p><b class="pr">${money(d.price)}</b> <s>${money(d.orig)}</s> ${d.pct}% off</p>
-<p><b>${esc(d.v.badge)}.</b> ${esc(d.v.reason)}</p>${d.url?`<a class="go" href="${esc(d.url)}" ${outbound}>See deal at ${esc(d.store)}</a>`:''}</div></li>`;
+<p><b>${esc(d.v.badge)}.</b> ${esc(d.v.reason)}</p>${d.url?`<a class="go" href="${esc(d.url)}" ${outbound}>See deal at ${esc(d.store)}</a> &middot; `:''}<a class="go" href="/p/${esc(d.id)}/">Price history &amp; alerts</a></div></li>`;
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${esc(url)}"><meta name="robots" content="${robots}">
@@ -88,6 +89,10 @@ for(const s of storeKeys){
     intro:intro(s,list),list,crumbs:[['Home','/'],[`${s} deals`,`/stores/${slug(s)}/`]]});
 }
 
+// Product pages with price history and alert sign-up
+const products=await buildProducts({root,pub,site,esc,css,money,fmtTime,deals,feed,footerLinks,robots,CATS,slug,demo,updated});
+console.log(`Product pages: ${products.count} (${products.pages.length} live).`);
+
 // Home page: SEO tags in the head, plain links to every page in the footer
 const homeUrl=site.url+'/',hTitle=`Holiday Deals ${year}: Real Price Drops & Christmas Sales | ${site.name}`;
 const hDesc='Search holiday deals. Prices from Best Buy, Walmart, Target and more are checked against the store page and tracked daily, so you can spot a real deal.';
@@ -124,7 +129,7 @@ if(demo){
   await rm(path.join(pub,'sitemap.xml'),{force:true});
   await writeFile(path.join(pub,'robots.txt'),'User-agent: *\nDisallow: /\n');
 }else{
-  const day=updated.toISOString().slice(0,10),urls=['/',...ads.pages,...pages,...infoUrls];
+  const day=updated.toISOString().slice(0,10),urls=['/',...ads.pages,...pages,...products.pages,...infoUrls];
   await writeFile(path.join(pub,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u=>`<url><loc>${site.url}${u}</loc><lastmod>${day}</lastmod></url>`).join('\n')}\n</urlset>\n`);
   await writeFile(path.join(pub,'robots.txt'),`User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
 }
