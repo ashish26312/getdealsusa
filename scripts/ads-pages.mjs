@@ -15,6 +15,8 @@ export function statusOf(m,now=Date.now()){
 }
 // Recomputes the badges in the visitor's browser, so they stay right between builds.
 const liveJs=`<script>(function(){var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],n=Date.now();document.querySelectorAll('[data-s]').forEach(function(el){var s=Date.parse(el.dataset.s),e=Date.parse(el.dataset.e),p=el.dataset.s.slice(5,10).split('-'),k=n>e?'ended':n>=s?'live':'soon';el.className='bd '+k;el.textContent=k==='ended'?'Ended':k==='live'?'Live now':'Starts '+M[+p[0]-1]+' '+(+p[1])})})()</script>`;
+const HUBJS=`<script>(function(){var t=document.querySelectorAll('.gl tbody tr'),l=document.querySelectorAll('.gl tbody .bd.live').length,e=document.getElementById('livecount');if(e&&t.length)e.textContent=l+' of '+t.length+' sales are live now.'})()</script>`;
+const stripJs=`<script>(function(){var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],n=Date.now();document.querySelectorAll('[data-s]').forEach(function(el){var s=Date.parse(el.dataset.s),e=Date.parse(el.dataset.e),p=el.dataset.s.slice(5,10).split('-'),k=n>e?'ended':n>=s?'live':'soon';if(k==='ended'){var c=el.closest('.adc');if(c){c.remove();return}}el.className='bd '+k;el.textContent=k==='live'?'Live now':'Starts '+M[+p[0]-1]+' '+(+p[1])});var cs=document.querySelectorAll('.adrail .adc'),h=document.getElementById('adcount'),lv=document.querySelectorAll('.adrail .bd.live').length;if(!cs.length){var sec=document.querySelector('.adstrip');if(sec)sec.style.display='none'}else if(h){h.textContent=lv?'Holiday sales on now at '+lv+' store'+(lv>1?'s':''):'Upcoming holiday sales'}})()</script>`;
 
 export const ADS_CSS=`.bd{display:inline-block;font:700 12px/1 system-ui,sans-serif;padding:5px 9px;border-radius:999px;white-space:nowrap}
 .bd.live{background:#DDF3E4;color:#14532D}.bd.soon{background:#FFF1DC;color:#7A3E00}.bd.ended{background:#ECEEEA;color:#58665C}
@@ -52,16 +54,16 @@ export async function buildAds({root,pub,site,esc,css,icon,footerLinks,robots,ye
   const head=(p,title,desc,ld)=>`<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${site.url}${p}"><meta name="robots" content="${robots}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="${esc(site.name)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${site.url}${p}"><meta name="twitter:card" content="summary">
+<meta property="og:type" content="website"><meta property="og:site_name" content="${esc(site.name)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${site.url}${p}"><meta property="og:image" content="${site.url}/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="GetDealsUSA: real prices, real drops, know when to buy"><meta name="twitter:image" content="${site.url}/og-image.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#1E4D38"><script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script><style>${css}${ADS_CSS}</style></head>`;
-  const foot=`<nav class="ft" aria-label="Site"><a href="/">All deals</a> <a href="/black-friday-ads/">Holiday sale ads</a> ${footerLinks(site)}</nav></div>${liveJs}</body></html>\n`;
+  const foot=`<nav class="ft" aria-label="Site"><a href="/">All deals</a> <a href="/black-friday-ads/">Holiday sale ads</a> ${footerLinks(site)}</nav></div>${liveJs}${HUBJS}</body></html>\n`;
   const hub='/black-friday-ads/',pages=[];
   await rm(path.join(pub,'black-friday-ads'),{recursive:true,force:true});
 
   // Hub
   {
-    const title=`Holiday Sale Ads ${year}: ${stores.length} Stores' Cyber Week & December Deals | ${site.name}`;
-    const desc=`Holiday ${year} sale ads from ${stores.slice(0,6).map(s=>s.store).join(', ')} and more: Cyber Week and December sale dates and headline deals, in one place.`;
+    const title=`Holiday Sale Ads ${year}: ${stores.length} Stores' December & Christmas Deals | ${site.name}`;
+    const desc=`Holiday ${year} sale ads from ${stores.slice(0,6).map(s=>s.store).join(', ')} and more: December sale dates and headline deals, in one place.`;
     const ld=[{'@context':'https://schema.org','@type':'CollectionPage',name:`Holiday sale ads ${year}`,url:site.url+hub,description:desc},
       {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:site.url+'/'},{'@type':'ListItem',position:2,name:'Holiday sale ads',item:site.url+hub}]}];
     const live=stores.filter(s=>statusOf(s.main,now).k==='live').length;
@@ -70,7 +72,7 @@ export async function buildAds({root,pub,site,esc,css,icon,footerLinks,robots,ye
     const html=`${head(hub,title,desc,ld)}
 <body><div class="w"><nav class="c" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; Holiday sale ads</nav>
 <h1>Holiday sale ads ${year}</h1>
-<p>Every big store's current sale in one place: Cyber Week and December sale dates and the headline deals from each ad, plus how each store handled Thanksgiving (Nov 26) and Black Friday (Nov 27). ${live} of ${stores.length} sales are live now.</p>
+<p>Every big store's current sale in one place: December sale dates and the headline deals from each ad, plus how each store handled Thanksgiving (Nov 26) and Black Friday (Nov 27). <span id="livecount">${live} of ${stores.length} sales are live now.</span></p>
 <p class="note">${disclaimer}</p>
 <h2>At a glance</h2>${table}
 <h2>Doorbusters by store</h2>${cards}
@@ -82,7 +84,7 @@ ${foot}`;
   // One page per store
   for(const s of stores){
     const p=`${hub}${s.slug}/`;
-    const title=`${s.store} Holiday Sale Ad ${year}: Cyber Week Dates & Deals | ${site.name}`;
+    const title=`${s.store} Holiday Sale Ad ${year}: Dates & Deals | ${site.name}`;
     const desc=`${s.store} holiday sales ${year}: ${s.main.name} runs ${range(s.main)}. See the sale dates and advertised deals.`;
     const ld=[{'@context':'https://schema.org','@type':'WebPage',name:`${s.store} holiday sale ad ${year}`,url:site.url+p,description:desc},
       {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:site.url+'/'},{'@type':'ListItem',position:2,name:'Holiday sale ads',item:site.url+hub},{'@type':'ListItem',position:3,name:s.store,item:site.url+p}]}];
@@ -111,9 +113,9 @@ ${foot}`;
 .adc .mono{width:38px;height:38px;border-radius:10px;font-size:14px;flex:none;display:grid;place-items:center;font-weight:800;color:#fff}
 .adc .db{font-size:13px;line-height:1.35;border-top:1px dashed var(--line,#DDE3DA);padding-top:8px}.adc .db em{font-style:normal;font-weight:800;color:var(--deal)}
 ${ADS_CSS.split('\n').filter(l=>l.startsWith('.bd')||l.startsWith('@media')).join('\n')}</style>
-<section class="adstrip" aria-label="Holiday sale ads by store"><div class="hd"><h2>Holiday sales on now at ${cur.length} stores</h2><a href="${hub}">See every ad &rarr;</a></div>
-<p class="s">Cyber Week and December sale dates and each store's headline deals.</p>
+<section class="adstrip" aria-label="Holiday sale ads by store"><div class="hd"><h2 id="adcount">Holiday sales on now at ${cur.length} stores</h2><a href="${hub}">See every ad &rarr;</a></div>
+<p class="s">December sale dates and each store's headline deals.</p>
 <div class="adrail">${cur.map(s=>{const h=s.highlights[0];return `<a class="adc" href="${hub}${s.slug}/"><span class="t"><span class="mono" style="background:${color(s.store)}" aria-hidden="true">${esc(initials(s.store))}</span><span><b>${esc(s.store)}</b><small>${esc(range(s.main))}</small></span></span><span>${badge(s.main)}</span>${h?`<span class="db">${esc(h.item)} <em>${esc(h.price)}</em></span>`:`<span class="db">${esc(s.main.name)}</span>`}</a>`}).join('')}</div></section>
-${liveJs}`;
+${stripJs}`;
   return {pages,strip};
 }
