@@ -69,7 +69,7 @@ const catKeys=Object.keys(CATS).filter(k=>deals.filter(d=>d.cat===k).length>=sit
 const storeKeys=stores.filter(s=>deals.filter(d=>d.store===s).length>=site.minDealsPerPage);
 const catLinks=catKeys.map(k=>`<a href="/deals/${k}/">${esc(CATS[k].n)}</a>`).join(' &middot; ');
 const storeLinks=storeKeys.map(s=>`<a href="/stores/${slug(s)}/">${esc(s)}</a>`).join(' &middot; ');
-const more=`<strong>More deals:</strong> ${catLinks}${storeKeys.length?'<br><strong>By store:</strong> '+storeLinks:''}<br><a href="/">All Thanksgiving deals</a> &middot; <a href="/black-friday-ads/">Black Friday ads by store</a>`;
+const more=`<strong>More deals:</strong> ${catLinks}${storeKeys.length?'<br><strong>By store:</strong> '+storeLinks:''}<br><a href="/">All holiday deals</a> &middot; <a href="/black-friday-ads/">Holiday sale ads by store</a>`;
 
 await rm(path.join(pub,'deals'),{recursive:true,force:true});
 await rm(path.join(pub,'stores'),{recursive:true,force:true});
@@ -77,20 +77,20 @@ const pages=[];
 async function write(p,opts){await mkdir(path.join(pub,p),{recursive:true});await writeFile(path.join(pub,p,'index.html'),shell({p,more,...opts}));pages.push(p)}
 for(const k of catKeys){
   const list=deals.filter(d=>d.cat===k).sort(best),n=CATS[k].n,nm=n.toLowerCase();
-  await write(`/deals/${k}/`,{title:`${n} Deals for Thanksgiving ${year} | ${site.name}`,h1:`${n} deals for Thanksgiving ${year}`,
+  await write(`/deals/${k}/`,{title:`${n} Holiday Deals ${year} | ${site.name}`,h1:`${n} holiday deals ${year}`,
     desc:`${list.length} ${nm} deals from ${new Set(list.map(d=>d.store)).size} stores, updated ${dateStr}. Prices are checked against store pages and tracked daily.`,
     intro:intro(nm,list),list,crumbs:[['Home','/'],[`${n} deals`,`/deals/${k}/`]]});
 }
 for(const s of storeKeys){
   const list=deals.filter(d=>d.store===s).sort(best);
-  await write(`/stores/${slug(s)}/`,{title:`${s} Thanksgiving Deals ${year} | ${site.name}`,h1:`${s} Thanksgiving deals ${year}`,
+  await write(`/stores/${slug(s)}/`,{title:`${s} Holiday Deals ${year} | ${site.name}`,h1:`${s} holiday deals ${year}`,
     desc:`${list.length} ${s} deals, updated ${dateStr}. Prices are checked against the store page and tracked daily.`,
     intro:intro(s,list),list,crumbs:[['Home','/'],[`${s} deals`,`/stores/${slug(s)}/`]]});
 }
 
 // Home page: SEO tags in the head, plain links to every page in the footer
-const homeUrl=site.url+'/',hTitle=`Thanksgiving & Black Friday Deals ${year} | ${site.name}`;
-const hDesc='Search Thanksgiving, Black Friday and Cyber Monday deals. Prices from Best Buy, Walmart, Target and more are checked against the store page and tracked daily, so you can spot a real deal.';
+const homeUrl=site.url+'/',hTitle=`Holiday Deals ${year}: Cyber Week & Christmas Sales | ${site.name}`;
+const hDesc='Search Cyber Week and holiday deals. Prices from Best Buy, Walmart, Target and more are checked against the store page and tracked daily, so you can spot a real deal.';
 const icon="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%231E4D38'/%3E%3Cpath d='M6 12V6h6l7 7-6 6z' fill='none' stroke='%23F3F8F4' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E";
 const head=`<title>${esc(hTitle)}</title><meta name="description" content="${esc(hDesc)}"><link rel="canonical" href="${homeUrl}"><meta name="robots" content="${robots}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="${esc(site.name)}"><meta property="og:title" content="${esc(hTitle)}"><meta property="og:description" content="${esc(hDesc)}"><meta property="og:url" content="${homeUrl}"><meta name="twitter:card" content="summary">
@@ -99,7 +99,7 @@ const browse=`<style>.browse{margin:0 0 18px;line-height:1.9}.browse h2{font:700
 <nav class="browse" aria-label="Browse deals"><h2>Browse deals</h2>${catKeys.length?`<div>By category: ${catKeys.map(k=>`<a href="/deals/${k}/">${esc(CATS[k].n)} (${deals.filter(d=>d.cat===k).length})</a>`).join(' &middot; ')}</div>`:''}${storeKeys.length?`<div>By store: ${storeKeys.map(s=>`<a href="/stores/${slug(s)}/">${esc(s)}</a>`).join(' &middot; ')}</div>`:''}<div>${footerLinks(site).replace(/<\/a> <a/g,'</a> &middot; <a')}</div></nav>`;
 const swap=(h,tag,body)=>{const re=new RegExp(`<!--SEO:${tag}-->[\\s\\S]*?<!--/SEO:${tag}-->`);if(!re.test(h)){console.warn(`Marker SEO:${tag} not found in public/index.html`);return h}return h.replace(re,()=>`<!--SEO:${tag}-->\n${body}\n<!--/SEO:${tag}-->`)};
 const ads=await buildAds({root,pub,site,esc,css,icon,footerLinks,robots,year});
-await writeFile(homePath,swap(swap(swap(home,'HEAD',head),'BROWSE',browse.replace('<div>By store:','<div><a href="/black-friday-ads/">Black Friday ads by store</a></div><div>By store:')),'ADS',ads.strip));
+await writeFile(homePath,swap(swap(swap(home,'HEAD',head),'BROWSE',browse.replace('<div>By store:','<div><a href="/black-friday-ads/">Holiday sale ads by store</a></div><div>By store:')),'ADS',ads.strip));
 
 // About, Contact, Privacy, Terms, Affiliate disclosure
 const infoUrls=[];
