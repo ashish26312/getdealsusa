@@ -1,0 +1,7 @@
+name = "getdealsusa"
+pages_build_output_dir = "public"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "SUBSCRIBERS"
+id = "8db5e3fdd9594cc391a397acedf36e29"
