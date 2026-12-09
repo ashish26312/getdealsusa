@@ -42,6 +42,8 @@
     {"match": "walmart.com/ip/628022839", "points": [["2026-10-09", 79]],
      "sources": ["parade.com Walmart Barbie Malibu Dollhouse article ($79 on record Oct 9, 2026; was $125)"]},
     {"match": "ID=25338057", "points": [["2026-10-10", 289.95]],
-     "sources": ["shopping.yahoo.com Le Creuset at Macy's ($289.95 on record Oct 10, 2026, was $460; still $289.95 on Nov 25, 2026)"]}
+     "sources": ["shopping.yahoo.com Le Creuset at Macy's ($289.95 on record Oct 10, 2026, was $460; still $289.95 on Nov 25, 2026)"]},
+    {"match": "/17835006350", "points": [["2026-10-05", 179], ["2026-11-16", 179], ["2026-11-22", 149], ["2026-11-24", 139]],
+     "sources": ["slickdeals.net/f/19632390 Price Intelligence, Walmart ($179 on record 2026-10-05; $179 on 2026-11-16; $149 on 2026-11-22; $139 on 2026-11-24)", "phonearena.com Walmart AirPods Pro 3 Black Friday 2026 article ($149 vs $249 list on 2026-11-23)"]}
   ]
 }
