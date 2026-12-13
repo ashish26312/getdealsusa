@@ -44,6 +44,8 @@
     {"match": "ID=25338057", "points": [["2026-10-10", 289.95]],
      "sources": ["shopping.yahoo.com Le Creuset at Macy's ($289.95 on record Oct 10, 2026, was $460; still $289.95 on Nov 25, 2026)"]},
     {"match": "/17835006350", "points": [["2026-10-05", 179], ["2026-11-16", 179], ["2026-11-22", 149], ["2026-11-24", 139]],
-     "sources": ["slickdeals.net/f/19632390 Price Intelligence, Walmart ($179 on record 2026-10-05; $179 on 2026-11-16; $149 on 2026-11-22; $139 on 2026-11-24)", "phonearena.com Walmart AirPods Pro 3 Black Friday 2026 article ($149 vs $249 list on 2026-11-23)"]}
+     "sources": ["slickdeals.net/f/19632390 Price Intelligence, Walmart ($179 on record 2026-10-05; $179 on 2026-11-16; $149 on 2026-11-22; $139 on 2026-11-24)", "phonearena.com Walmart AirPods Pro 3 Black Friday 2026 article ($149 vs $249 list on 2026-11-23)"]},
+    {"match": "J7XSRH5RCF", "points": [["2026-11-17", 378]],
+     "sources": ["9to5google.com/2026/11/17/sony-bose-nothing-noise-cancelling-headphones-black-friday ($378 at Best Buy (also Amazon, Sony), all colors, Nov 17, 2026; 'usually sold for $459')"]}
   ]
 }
