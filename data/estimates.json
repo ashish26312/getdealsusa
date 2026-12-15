@@ -46,6 +46,12 @@
     {"match": "/17835006350", "points": [["2026-10-05", 179], ["2026-11-16", 179], ["2026-11-22", 149], ["2026-11-24", 139]],
      "sources": ["slickdeals.net/f/19632390 Price Intelligence, Walmart ($179 on record 2026-10-05; $179 on 2026-11-16; $149 on 2026-11-22; $139 on 2026-11-24)", "phonearena.com Walmart AirPods Pro 3 Black Friday 2026 article ($149 vs $249 list on 2026-11-23)"]},
     {"match": "J7XSRH5RCF", "points": [["2026-11-17", 378]],
-     "sources": ["9to5google.com/2026/11/17/sony-bose-nothing-noise-cancelling-headphones-black-friday ($378 at Best Buy (also Amazon, Sony), all colors, Nov 17, 2026; 'usually sold for $459')"]}
+     "sources": ["9to5google.com/2026/11/17/sony-bose-nothing-noise-cancelling-headphones-black-friday ($378 at Best Buy (also Amazon, Sony), all colors, Nov 17, 2026; 'usually sold for $459')"]},
+    {"match": "prd-7268631", "points": [["2026-10-24", 49.99]],
+     "sources": ["kohls.com product page, copy dated Oct 24, 2026 ($49.99 sale, reg. $99.99)"]},
+    {"match": "prd-7105341", "points": [["2026-10-21", 249.99], ["2026-11-26", 139.99]],
+     "sources": ["kohls.com product page, copy dated Oct 21, 2026 ($249.99, no sale)", "kohls.com Ninja Kitchen listing, copy dated Nov 26, 2026 ($139.99 sale, reg. $249.99)"]},
+    {"match": "/5378966764", "points": [["2026-10-18", 49.97]],
+     "sources": ["walmart.com product page, copy dated Oct 18, 2026 ($49.97, was $64.99)"]}
   ]
 }
