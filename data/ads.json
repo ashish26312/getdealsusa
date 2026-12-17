@@ -1,6 +1,6 @@
 {
   "_note": "Black Friday ads by store. Facts come from each store's own announcements and deal-news coverage (see sources). Highlight prices are ADVERTISED prices and are not checked on product pages like the deals in products.csv. main.start/main.end (ISO) drive the Live now / Starts / Ended badge. Edit here, then run node scripts/build-seo.mjs.",
-  "checked": "2026-12-15",
+  "checked": "2026-12-17",
   "stores": [
     {
       "store": "Walmart", "slug": "walmart",
@@ -102,7 +102,7 @@
       "events": [
         {"name": "Black Friday Week & Cyber Monday", "dates": "Nov 19–30", "note": "Ended"},
         {"name": "Prime Store Card offer", "dates": "Nov 22–30", "note": "Ended"},
-        {"name": "Amazon Holiday Sale", "dates": "Live from Dec 8", "note": "Still live Dec 10 with deals on Pixel 11, Pixel Watch 5, Echo and Alexa tablets; end date not announced"},
+        {"name": "Amazon Holiday Sale", "dates": "Live from Dec 8", "note": "Still live Dec 16 with deals on Apple, Pixel 11, Pixel Watch 5, Echo and Alexa tablets; delivery times are slipping, so check each listing; end date not announced"},
         {"name": "Last-Minute Gifts sale", "dates": "Live from Dec 9", "note": "Up to 45% off across most categories; end date not announced"}
       ],
       "highlights": [
@@ -113,9 +113,9 @@
         {"item": "Google Pixel Watch 5 (41mm, Wi-Fi)", "price": "$300", "was": "$400"},
         {"item": "LG 65\" C6 OLED TV", "price": "$1,399", "was": "$2,699"},
         {"item": "Apple 13\" MacBook Air (M5)", "price": "$999", "was": "$1,299"},
-        {"item": "Nintendo Switch 2 + Switch Sports Resort bundle", "price": "$499", "was": "$529"}
+        {"item": "Apple AirPods Max 2", "price": "$429", "was": "$549"}
       ],
-      "sources": [["Amazon", "https://www.aboutamazon.com/news/retail/amazon-black-friday-cyber-monday-deals-2026"], ["9to5Toys", "https://9to5toys.com/2026/12/08/amazons-2026-holiday-sale-live-airpods-google-pixel-android-echo/"], ["Tom's Guide", "https://tomsguide.com/sales-events/best-christmas-deals-that-arrive-by-december-24-2026"]]
+      "sources": [["Amazon", "https://www.aboutamazon.com/news/retail/amazon-black-friday-cyber-monday-deals-2026"], ["9to5Toys", "https://9to5toys.com/2026/12/16/apple-accessories-and-device-deals"], ["Tom's Guide", "https://tomsguide.com/sales-events/best-christmas-deals-that-arrive-by-december-24-2026"]]
     },
     {
       "store": "Costco", "slug": "costco",
@@ -178,9 +178,9 @@
         {"name": "Black Friday Deals", "dates": "Through Nov 30", "note": "Ended"},
         {"name": "Cyber Week Deals", "dates": "After Nov 30", "note": "Ended"},
         {"name": "Toy rewards", "dates": "Through Dec 24", "note": "10% rewards on all toys"},
-        {"name": "Holiday gifting deals", "dates": "Through Dec 24", "note": "Free same-day delivery on $200+ orders; last day to ship top gifting deals Dec 16"},
-        {"name": "Spend $200, get $20 coupon", "dates": "Dec 1–6", "note": "Ended; coupon loaded Dec 9, redeem by Dec 16"},
-        {"name": "Last day to ship top gifting deals", "dates": "Dec 16", "note": "Toys, electronics, jewelry and more"}
+        {"name": "Holiday gifting deals", "dates": "Through Dec 24", "note": "Free same-day delivery on $200+ orders"},
+        {"name": "Spend $200, get $20 coupon", "dates": "Dec 1–6", "note": "Ended"},
+        {"name": "Last day to ship top gifting deals", "dates": "Dec 16", "note": "Ended"}
       ],
       "highlights": [
         {"item": "Ferrero Rocher hazelnut chocolates (48 ct)", "price": "$14.24", "was": "$17.99"},
@@ -267,6 +267,8 @@
         {"item": "Koolaburra by UGG women's Burree platform slippers", "price": "$44.99", "was": "$89.99"},
         {"item": "Ninja Blast portable blender", "price": "$49.99", "was": "$69.99"},
         {"item": "Ninja Foodi 8-qt DualZone air fryer", "price": "$159.99", "was": "$199.99"},
+        {"item": "Beats Solo 4 on-ear headphones", "price": "$99.99", "was": "$199.99"},
+        {"item": "Conair DigitalAIRE drying wand (clearance)", "price": "$74.99", "was": "$149.99"},
         {"item": "Kohl’s Cash on every $50 spent (through Dec 24)", "price": "$10 Kohl’s Cash", "was": null}
       ],
       "sources": [["Kohl’s", "https://corporate.kohls.com/news/the-holiday-countdown-is-on-at-kohls-december-savings-exclusive-giveaways-and-convenient-ways-to-shop"], ["Kohl’s (product pages)", "https://www.kohls.com/"], ["dealnews (Kohl's)", "https://www.dealnews.com/c202/Clothing-Accessories/s1009/Kohls/"]]
@@ -377,18 +379,18 @@
         {"name": "Cyber Monday Deals", "dates": "Nov 30 – Dec 6", "note": "Ended"},
         {"name": "Dell Rewards early access", "dates": "Ended", "note": "3X Dell Rewards"},
         {"name": "Holiday price guarantee", "dates": "Purchases Nov 1–Dec 29", "note": "Extended returns to Jan 15, 2027 (or 30 days from delivery, whichever is later)"},
-        {"name": "Holiday Sale", "dates": "Now", "note": "Up to $700 off PCs; end date not published; order by Dec 22, 2 p.m. CT for holiday delivery; up to 9% back in Dell Rewards on Alienware monitors for a limited time"},
+        {"name": "Holiday Sale", "dates": "Now", "note": "Up to $850 off PCs and more; end date not published; order by Dec 22, 2 p.m. CT for holiday delivery; up to 9% back in Dell Rewards on Alienware monitors for a limited time"},
         {"name": "Xbox game offer", "dates": "Through Dec 31", "note": null}
       ],
       "highlights": [
-        {"item": "XPS 13 Laptop", "price": "$1,399.99", "was": "$1,799.99"},
+        {"item": "XPS 13 Laptop (Core Ultra 7, 16GB, 512GB)", "price": "$899.99", "was": "$1,599.99"},
         {"item": "XPS 14 Laptop (Core X7)", "price": "$2,469.99", "was": "$3,149.99"},
-        {"item": "Dell 16 Laptop (Core 5 120U, 16GB)", "price": "$899.99", "was": "$1,199.98"},
-        {"item": "Dell 14S Laptop (Ryzen AI 7, OLED)", "price": "$1,279.99", "was": "$1,649.99"},
+        {"item": "Dell 14 Plus Laptop", "price": "$799.99", "was": "$1,579.99"},
+        {"item": "Dell 14 Laptop", "price": "$499.99", "was": "$849.99"},
         {"item": "Alienware 16 Aurora Laptop (RTX 5050)", "price": "$1,399.99", "was": "$2,249.99"},
         {"item": "Alienware 16 Aurora Laptop (RTX 5060, 32GB)", "price": "$1,999.99", "was": "$2,699.99"},
         {"item": "Alienware Aurora Gaming Desktop (RTX 5080, 64GB)", "price": "$4,679.99", "was": "$5,279.99"},
-        {"item": "Alienware 32 4K QD-OLED Monitor (AW3225QF)", "price": "$849.99", "was": "$999.99"}
+        {"item": "Alienware 32 4K OLED Monitor (AW3226Q)", "price": "$649.99", "was": "$699.99"}
       ],
       "sources": [["Dell (Deals)", "https://www.dell.com/en-us/shop/deals"], ["dealnews", "https://www.dealnews.com/Dell-Holiday-Laptop-Deals-Up-to-40-off-free-shipping/22473310.html"], ["Dell (Holiday)", "https://dell.com/holiday"]]
     },
@@ -406,13 +408,13 @@
         {"item": "AirPods Pro 3 (Amazon)", "price": "$149", "was": "$249"},
         {"item": "AirPods 5 (Amazon)", "price": "$89", "was": "$129"},
         {"item": "13-inch MacBook Air M5, 16GB/512GB (Amazon)", "price": "$999", "was": "$1,299"},
-        {"item": "14-inch MacBook Pro M6, 16GB/1TB (Amazon)", "price": "$1,749", "was": "$1,999"},
+        {"item": "MacBook Neo, 256GB (Amazon)", "price": "$629", "was": "$699"},
         {"item": "Mac mini M6, 16GB/256GB (Amazon)", "price": "$779", "was": "$899"},
         {"item": "11-inch iPad Air M4, 128GB (Amazon)", "price": "$599", "was": "$749"},
-        {"item": "Apple Watch Series 12, 42mm GPS (Amazon)", "price": "$299", "was": "$399"},
-        {"item": "AirTag 2, 1-pack (Amazon, Best Buy)", "price": "$18.99", "was": "$29"}
+        {"item": "Apple Watch SE 3, 40mm GPS (Amazon)", "price": "$179", "was": "Save $70"},
+        {"item": "AirTag 2, 1-pack (Amazon, Best Buy)", "price": "$23", "was": "$29"}
       ],
-      "sources": [["Macworld", "https://www.macworld.com/article/541154/best-apple-deals.html"], ["9to5Mac", "https://9to5mac.com/2026/12/10/deals-m5-macbook-air-macbook-pro-airpods-ipad-air/"], ["MacRumors", "https://www.macrumors.com/2026/12/01/black-friday-cyber-monday-deals-gone/"]]
+      "sources": [["Macworld", "https://www.macworld.com/article/541154/best-apple-deals.html"], ["9to5Mac", "https://9to5mac.com/2026/12/10/deals-m5-macbook-air-macbook-pro-airpods-ipad-air/"], ["MacRumors", "https://www.macrumors.com/2026/12/16/best-apple-deals-for-christmas/"]]
     },
     {
       "store": "Nordstrom & Nordstrom Rack", "slug": "nordstrom",
@@ -425,14 +427,13 @@
         {"name": "Nordstrom Rack Black Friday", "dates": "Through Dec 1", "note": "Ended"},
         {"name": "Nordstrom Rack Cyber Monday deals", "dates": "Through Dec 1", "note": "Ended"},
         {"name": "Nordstrom Cyber Sale", "dates": "Through Dec 1", "note": "Ended"},
-        {"name": "Nordstrom Savings Event", "dates": "Dec 10–16", "note": "Up to 25% off fashion & beauty; restrictions apply"},
+        {"name": "Nordstrom Savings Event", "dates": "Dec 10–16", "note": "Ended"},
         {"name": "Nordstrom Designer Sale", "dates": "Live now", "note": "Up to 60% off top designer brands"},
         {"name": "Nordstrom credit card offer", "dates": "Through Dec 13", "note": "Ended"},
         {"name": "Nordstrom Rack holiday gift deals", "dates": "Live now (reported Dec 2–7)", "note": "Up to 83% off gifts; free shipping over $89; holiday purchases Oct 5–Dec 24 returnable until Jan 18"},
         {"name": "Nordstrom Rack Holiday Gift Sale", "dates": "From Dec 10", "note": "Up to 80% off; free shipping $89+; purchases through Dec 24 returnable until Jan 18, 2027"}
       ],
       "highlights": [
-        {"item": "Nordstrom fashion & beauty Savings Event (through Dec 16)", "price": "Up to 25% off", "was": null},
         {"item": "Nordstrom Designer Sale", "price": "Up to 60% off", "was": null},
         {"item": "Rack: Nordstrom men's cashmere crewneck sweater", "price": "$60", "was": "$165"},
         {"item": "Rack: Barefoot Dreams CozyChic throw", "price": "$60", "was": "$168"},

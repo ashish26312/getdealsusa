@@ -52,6 +52,8 @@
     {"match": "prd-7105341", "points": [["2026-10-21", 249.99], ["2026-11-26", 139.99]],
      "sources": ["kohls.com product page, copy dated Oct 21, 2026 ($249.99, no sale)", "kohls.com Ninja Kitchen listing, copy dated Nov 26, 2026 ($139.99 sale, reg. $249.99)"]},
     {"match": "/5378966764", "points": [["2026-10-18", 49.97]],
-     "sources": ["walmart.com product page, copy dated Oct 18, 2026 ($49.97, was $64.99)"]}
+     "sources": ["walmart.com product page, copy dated Oct 18, 2026 ($49.97, was $64.99)"]},
+    {"match": "prd-3592654", "points": [["2026-10-28", 45.50]],
+     "sources": ["kohls.com Mens Columbia Fleece listing, copy dated Oct 28, 2026 ($45.50 sale, orig. $65.00)"]}
   ]
 }
