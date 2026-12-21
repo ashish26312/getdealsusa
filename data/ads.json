@@ -1,6 +1,6 @@
 {
   "_note": "Black Friday ads by store. Facts come from each store's own announcements and deal-news coverage (see sources). Highlight prices are ADVERTISED prices and are not checked on product pages like the deals in products.csv. main.start/main.end (ISO) drive the Live now / Starts / Ended badge. Edit here, then run node scripts/build-seo.mjs.",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "stores": [
     {
       "store": "Walmart", "slug": "walmart",
@@ -47,7 +47,7 @@
         {"name": "Target Plus deals", "dates": "Dec 1–2", "note": "Ended"},
         {"name": "Target Circle GiftCard offer", "dates": "Dec 5–6", "note": "Ended"},
         {"name": "Deal of the Day & Holiday Price Match", "dates": "Nov 1–Dec 24", "note": "New daily deal every day; Price Match Guarantee through Dec 24"},
-        {"name": "Kids' & baby apparel sale", "dates": "Dec 13–19", "note": "30% off kids' and baby sweaters, sweatpants, outerwear and pajamas, incl. Cat & Jack"},
+        {"name": "Kids' & baby apparel sale", "dates": "Dec 13–19", "note": "Ended"},
         {"name": "Tech, kitchen & floorcare deals", "dates": "Dec 13–24", "note": "Up to 50% off KitchenAid, Ninja, Apple, Beats, Bose, Shark and Dyson"},
         {"name": "Toy deals", "dates": "Dec 17–24", "note": "Up to 50% off select toys (Gigglescape, Melissa & Doug, Hot Wheels, Disney)"},
         {"name": "Beauty gift sets BOGO 50%", "dates": "Dec 20–24", "note": "Buy one, get one 50% off BYOMA, Hero Cosmetics and TONYMOLY gift sets"},
@@ -77,7 +77,7 @@
         {"name": "Cyber Sunday & Monday", "dates": "Nov 29–30", "note": "Ended"},
         {"name": "Cyber Week", "dates": "Dec 1–6", "note": "Ended"},
         {"name": "12 Days of Gaming", "dates": "Through Dec 18", "note": "Ended"},
-        {"name": "Gift-Ready Deals", "dates": "From Dec 14 (weeklong)", "note": "Up to 50% off laptops, TVs, headphones, monitors, small appliances and Android phones; up to 65% off PlayStation games"},
+        {"name": "Gift-Ready Deals", "dates": "From Dec 14 (weeklong)", "note": "Ended"},
         {"name": "Last-Minute Savings Event", "dates": "Dec 18–24", "note": null},
         {"name": "Christmas Eve pickup & hours", "dates": "Dec 23–24", "note": "Order by 10:30 a.m. CT Dec 23 for next-day delivery on select gifts; by 12 p.m. local Dec 24 for same-day delivery; by 5 p.m. Dec 24 for pickup; stores open until 7 p.m."}
       ],
@@ -97,53 +97,56 @@
       "store": "Amazon", "slug": "amazon",
       "url": "https://www.amazon.com/blackfriday",
       "link_label": "Amazon's Black Friday page",
-      "main": {"name": "Super Saturday & Sunday", "start": "2026-12-19T00:00:00-08:00", "end": "2026-12-20T23:59:00-08:00"},
+      "main": {"name": "Holiday Sale & Same-Day Delivery through Christmas Eve", "start": "2026-12-08T00:00:00-08:00", "end": "2026-12-24T23:59:00-08:00"},
       "thanksgiving": "Online only", "bf_hours": null,
       "events": [
         {"name": "Black Friday Week & Cyber Monday", "dates": "Nov 19–30", "note": "Ended"},
         {"name": "Prime Store Card offer", "dates": "Nov 22–30", "note": "Ended"},
-        {"name": "Amazon Holiday Sale", "dates": "Live from Dec 8", "note": "Still live Dec 16 with deals on Apple, Pixel 11, Pixel Watch 5, Echo and Alexa tablets; delivery times are slipping, so check each listing; end date not announced"},
+        {"name": "Amazon Holiday Sale", "dates": "Live from Dec 8", "note": "Still live Dec 19 (Tom's Guide) with deals on Apple, Bose, Kindle, Echo and TVs; end date not announced"},
         {"name": "Last-Minute Gifts sale", "dates": "Live from Dec 9", "note": "Up to 45% off across most categories; end date not announced"},
-        {"name": "Super Saturday & Sunday", "dates": "Dec 19–20", "note": "Up to 45% off select last-minute gifts, up to 50% off select electronics and home & kitchen, up to 40% off select toys and beauty"},
-        {"name": "Christmas delivery", "dates": "Through Dec 24", "note": "Same-Day Delivery runs through Christmas Eve in 10,000+ U.S. cities and towns; look for \"Arrives before Christmas\" on the product page"}
+        {"name": "Super Saturday & Sunday", "dates": "Dec 19–20", "note": "Ended"},
+        {"name": "Christmas delivery", "dates": "Through Dec 24", "note": "Same-Day Delivery runs through Christmas Eve in 10,000+ U.S. cities and towns; look for \"Arrives before Christmas\" on the product page"},
+        {"name": "Extended holiday returns", "dates": "Purchases Nov 1–Dec 31", "note": "Most items returnable through Jan 31, 2027; Apple-branded products through Jan 15, 2027"}
       ],
       "highlights": [
         {"item": "Apple AirPods Pro 3", "price": "$149", "was": "$249"},
-        {"item": "Apple AirPods 5", "price": "$89", "was": "$129"},
-        {"item": "Google Pixel 11", "price": "From $699", "was": "$899"},
-        {"item": "Google Pixel 11 Pro XL (256GB)", "price": "$849", "was": "$1,299"},
-        {"item": "Google Pixel Watch 5 (41mm, Wi-Fi)", "price": "$300", "was": "$400"},
-        {"item": "LG 65\" C6 OLED TV", "price": "$1,399", "was": "$2,699"},
         {"item": "Apple 13\" MacBook Air (M5)", "price": "$999", "was": "$1,299"},
-        {"item": "Apple AirPods Max 2", "price": "$429", "was": "$549"}
+        {"item": "Apple 11\" iPad Air (128GB)", "price": "$599", "was": "$749"},
+        {"item": "Bose QuietComfort Headphones", "price": "$167", "was": "$359"},
+        {"item": "Amazon Kindle (16GB, 2026)", "price": "$119", "was": "$169"},
+        {"item": "TCL 75\" QM8L Mini-LED 4K TV", "price": "$1,397", "was": "$2,999"},
+        {"item": "KitchenAid Artisan 5-qt stand mixer", "price": "$349", "was": "$499"},
+        {"item": "Fire TV Stick 4K", "price": "$24", "was": "$59"}
       ],
-      "sources": [["Amazon", "https://www.aboutamazon.com/news/retail/amazon-super-saturday-2026-holiday-deals"], ["9to5Toys", "https://9to5toys.com/2026/12/16/apple-accessories-and-device-deals"], ["Tom's Guide", "https://tomsguide.com/sales-events/best-christmas-deals-that-arrive-by-december-24-2026"]]
+      "sources": [["Amazon (holiday delivery)", "https://www.aboutamazon.com/news/retail/amazon-holiday-delivery"], ["Amazon (Super Saturday)", "https://www.aboutamazon.com/news/retail/amazon-super-saturday-2026-holiday-deals"], ["Tom's Guide", "https://www.tomsguide.com/sales-events/37-best-amazon-weekend-deals-to-shop-before-christmas-last-minute-finds-from-apple-lego-skechers-and-more"]]
     },
     {
       "store": "Costco", "slug": "costco",
       "url": "https://www.costco.com/black-friday.html",
       "link_label": "Costco's Black Friday page",
-      "main": {"name": "Member Savings", "start": "2026-11-16T00:00:00-05:00", "end": "2026-12-20T23:59:00-05:00"},
+      "main": {"name": "Holiday Savings", "start": "2026-12-05T00:00:00-05:00", "end": "2026-12-24T23:59:00-05:00"},
       "thanksgiving": "Closed (online deals)", "bf_hours": "Regular hours, no early opening",
       "events": [
         {"name": "Holiday Savings", "dates": "Nov 16–30", "note": "Ended"},
         {"name": "Thanksgiving online deals", "dates": "Nov 26", "note": "Ended"},
         {"name": "Black Friday sale", "dates": "Nov 27–30", "note": "Ended"},
         {"name": "Cyber Monday (online)", "dates": "Nov 30", "note": "Ended"},
-        {"name": "Member Savings book", "dates": "Nov 16–Dec 20", "note": "Ninja and air fryer deals run through Dec 20; Oura Ring 5 bundle ended Dec 6"},
-        {"name": "Holiday Savings", "dates": "Dec 5–24", "note": "In warehouse through Dec 24, online through Dec 25"}
+        {"name": "Member Savings book", "dates": "Nov 16–Dec 20", "note": "Ended"},
+        {"name": "Holiday Savings", "dates": "Dec 5–24", "note": "In warehouse through Dec 24, online through Dec 25"},
+        {"name": "Christmas Eve hours", "dates": "Dec 24", "note": "Warehouses open 8:30 a.m.–5 p.m.; closed Christmas Day"},
+        {"name": "New Year's Eve hours", "dates": "Dec 31", "note": "Warehouses open 8:30 a.m.–5 p.m."}
       ],
       "highlights": [
-        {"item": "Ninja Luxe Café Pro Series espresso machine", "price": "$499.99", "was": "$629.99"},
-        {"item": "Bose SoundLink Home Bluetooth speaker", "price": "$99.99", "was": "$179.99"},
-        {"item": "Samsung 34\" ViewFinity ultra-wide monitor", "price": "$199.99", "was": "Save $50"},
-        {"item": "Nielsen-Massey vanilla extract gift pack (through Dec 22)", "price": "$29.99", "was": "Save $10"},
+        {"item": "Samsung 34\" ViewFinity UWQHD curved monitor", "price": "$199.99", "was": "Save $50"},
         {"item": "Dell Tower desktop (Core Ultra 5, 16GB/512GB)", "price": "$699.99", "was": "Save $300"},
         {"item": "KitchenAid 6-qt bowl-lift stand mixer", "price": "$299.99", "was": "Save $100"},
-        {"item": "Lenovo IdeaPad 5i 2-in-1 15.3\"", "price": "$999.99", "was": "Save $300"},
-        {"item": "HP OmniBook 3 14\" Copilot+ PC", "price": "$599.99", "was": "Save $200"}
+        {"item": "Lenovo IdeaPad 5i 2-in-1 15.3\" Copilot+ PC", "price": "$999.99", "was": "Save $300"},
+        {"item": "HP OmniBook 3 14\" Copilot+ PC", "price": "$599.99", "was": "Save $200"},
+        {"item": "DPS Recon gaming office chair", "price": "$129.99", "was": "Save $70"},
+        {"item": "Tresanti Aurora 47\" sit-stand desk", "price": "$179.99", "was": "Save $100"},
+        {"item": "Nielsen-Massey vanilla extract gift pack (through Dec 22)", "price": "$29.99", "was": "Save $10"}
       ],
-      "sources": [["Costco", "https://www.costco.com/o/-/holiday-savings"], ["FinanceBuzz", "https://financebuzz.com/news/costco-deals-hitting-shelves-december-2026"], ["Mashed", "https://www.mashed.com/2332212/costco-item-price-cuts-dcember-2026/"]]
+      "sources": [["Costco", "https://www.costco.com/o/-/holiday-savings"], ["Mashed", "https://www.mashed.com/2332212/costco-item-price-cuts-dcember-2026/"], ["DealNews (holiday hours)", "https://www.dealnews.com/features/costco/holiday-hours/"]]
     },
     {
       "store": "Sam's Club", "slug": "sams-club",
@@ -156,7 +159,9 @@
         {"name": "Countdown to Black Friday", "dates": "Nov 15–25", "note": "Ended"},
         {"name": "Black Friday Preview", "dates": "Nov 26–29", "note": "Ended"},
         {"name": "Nex Playground offer", "dates": "Nov 19–Dec 1", "note": "Ended"},
-        {"name": "December Instant Savings", "dates": "Dec 2–29", "note": "Online from 12:01 a.m. ET, in clubs from 7 a.m. Dec 2; some deals run into January"}
+        {"name": "December Instant Savings", "dates": "Dec 2–29", "note": "Online from 12:01 a.m. ET, in clubs from 7 a.m. Dec 2; some deals run into January"},
+        {"name": "Christmas Eve hours", "dates": "Dec 24", "note": "10 a.m.–6 p.m. (Plus members from 8 a.m.); closed Christmas Day"},
+        {"name": "New Year's Eve hours", "dates": "Dec 31", "note": "10 a.m.–6 p.m. (Plus members from 8 a.m.)"}
       ],
       "highlights": [
         {"item": "De’Longhi Magnifica Evo Next espresso machine", "price": "$649", "was": "$999"},
@@ -259,13 +264,12 @@
         {"name": "Super Weekend 1", "dates": "Dec 5–6", "note": "Ended"},
         {"name": "Super Sale: Under $10", "dates": "Through Dec 13", "note": "Ended"},
         {"name": "Super Weekend 2", "dates": "Dec 12–13", "note": "Ended"},
-        {"name": "Holiday Savings Blitz", "dates": "Dec 19–20", "note": "Up to 50% off last-minute gifts (toys, beauty, jewelry), plus extra 25% off"},
+        {"name": "Holiday Savings Blitz", "dates": "Dec 19–20", "note": "Ended"},
         {"name": "Weekend in-store Kohl’s Cash giveaway", "dates": "Every Sat & Sun until Christmas", "note": "First 100 shoppers per store get $5–$100 Kohl’s Cash"},
         {"name": "Extended store hours", "dates": "Dec 11–24", "note": "8 a.m.–11 p.m. Dec 11–17; 8 a.m.–midnight Dec 18; 7 a.m.–midnight Dec 19–23; most stores 7 a.m.–7 p.m. Dec 24"},
         {"name": "Super Weekend Deals", "dates": "Through Dec 13", "note": "Ended"}
       ],
       "highlights": [
-        {"item": "Last-minute gifts: toys, beauty, jewelry (Dec 19–20)", "price": "Up to 50% off + extra 25%", "was": null},
         {"item": "Koolaburra by UGG women's Burree platform slippers", "price": "$44.99", "was": "$89.99"},
         {"item": "Ninja Blast portable blender", "price": "$49.99", "was": "$69.99"},
         {"item": "Ninja Foodi 8-qt DualZone air fryer", "price": "$159.99", "was": "$199.99"},
@@ -287,16 +291,22 @@
         {"name": "Cyber Monday", "dates": "Nov 29–30", "note": "Ended"},
         {"name": "Friends & Family Sale", "dates": "Dec 1–10", "note": "Ended"},
         {"name": "One Day Sale (Gifting Edition)", "dates": "Dec 11–13", "note": "Ended"},
+        {"name": "The Great Gift Sale", "dates": "Live now (Dec 21)", "note": "30–70% off select styles; extra 15% off fine jewelry with code EXTRA15; end date not published"},
+        {"name": "Squishy toy daily drops", "dates": "Through Dec 24", "note": "Online"},
+        {"name": "Same-day delivery cutoff", "dates": "Order by noon Dec 23", "note": "$5 with $25+ purchase (DoorDash)"},
         {"name": "Beauty Haul-a-Days", "dates": "Through Dec 25", "note": "Free gifts with purchase and daily beauty drops"}
       ],
       "highlights": [
-        {"item": "Polo Ralph Lauren men's wool-cashmere cable-knit sweater", "price": "$120", "was": "Save $45"},
-        {"item": "Tissot Chemin des Tourelles Powermatic 80 watch", "price": "$570", "was": "Save $380"},
-        {"item": "Cole Haan men's GrandPrø Breakaway sneaker", "price": "$78", "was": "Save $52"},
-        {"item": "Created for Macy's Twelve Days of Scents for Him gift set", "price": "$28", "was": null},
-        {"item": "Le Creuset 6.5-qt deep round Dutch oven", "price": "$289.95", "was": "$460"}
+        {"item": "Hotel Collection throws", "price": "From $34.99", "was": "$130–$250"},
+        {"item": "Women's pajama separates", "price": "From $12.99", "was": "$24–$40"},
+        {"item": "Women's and men's sweaters", "price": "Under $50", "was": "$70–$110"},
+        {"item": "Ninja kitchen appliances", "price": "From $79.99", "was": "$99.99–$599.99"},
+        {"item": "Gold jewelry (extra 15% off with code EXTRA15)", "price": "65–70% off + extra 15%", "was": null},
+        {"item": "Men's designer suits, blazers and dress pants", "price": "50–70% off", "was": null},
+        {"item": "Coats (wool, puffer, parka)", "price": "30–65% off", "was": null},
+        {"item": "Top toys (LEGO, Disney Princess)", "price": "20% off", "was": null}
       ],
-      "sources": [["dealnews", "https://www.dealnews.com/Macys-One-Day-Sale-Up-to-81-off-free-shipping-w-39/22489524.html"], ["dealnews (gift card offer)", "https://www.dealnews.com/Macys-One-Day-Sale-Mens-Luxury-Holiday-Gifts-for-Up-to-70-off-10-gift-card-w-every-50-free-shipping-w-39/22493106.html"], ["Macy's", "https://www.macys.com/"]]
+      "sources": [["Macy's", "https://www.macys.com/"], ["dealnews", "https://www.dealnews.com/Macys-One-Day-Sale-Up-to-81-off-free-shipping-w-39/22489524.html"], ["dealnews (gift card offer)", "https://www.dealnews.com/Macys-One-Day-Sale-Mens-Luxury-Holiday-Gifts-for-Up-to-70-off-10-gift-card-w-every-50-free-shipping-w-39/22493106.html"]]
     },
     {
       "store": "JCPenney", "slug": "jcpenney",
@@ -328,21 +338,22 @@
       "events": [
         {"name": "Black Friday deals", "dates": "Nov 22–Dec 5", "note": "Ended"},
         {"name": "DICK'S Deal Days", "dates": "Dec 6–11", "note": "Ended"},
-        {"name": "Hot Holiday Deals", "dates": "From Dec 12", "note": "Up to 50% off holiday deals and up to 40% off top brands (Nike, adidas, Under Armour)"},
-        {"name": "Extra 25% off clearance", "dates": "Through Dec 20", "note": "Select styles"},
+        {"name": "Hot Holiday Deals", "dates": "From Dec 12", "note": "Up to 50% off holiday deals and up to 40% off top brands (Nike, adidas, Under Armour); up to 50% off family fleece; no end date posted"},
+        {"name": "Extra 25% off clearance", "dates": "Through Dec 20", "note": "Ended"},
         {"name": "Holiday shoe deals", "dates": "Through Dec 13", "note": "Ended"},
-        {"name": "Christmas shipping cutoff", "dates": "Dec 18", "note": "Order by Dec 18 to get gifts by Dec 24, or use same-day pickup or delivery"}
+        {"name": "Christmas shipping cutoff", "dates": "Dec 18", "note": "Ended"}
       ],
       "highlights": [
-        {"item": "Nike men's Club Fleece hoodie", "price": "$39.99", "was": "$70"},
-        {"item": "YETI Tundra 35 cooler", "price": "$221.25", "was": "$295"},
-        {"item": "Lifetime 52\" NBA MVP portable basketball hoop", "price": "$399.98", "was": "$649.99"},
-        {"item": "Goaliath 60\" Ignite basketball hoop", "price": "$749.98", "was": "$1,999.99"},
         {"item": "Sole F63 treadmill", "price": "$899.98", "was": "$1,999.99"},
+        {"item": "Goaliath 60\" Ignite basketball hoop", "price": "$749.98", "was": "$1,999.99"},
+        {"item": "YETI Tundra 35 cooler", "price": "$221.25", "was": "$295"},
+        {"item": "adidas men's Adizero EVO SL running shoes", "price": "$104.99", "was": "$149.99"},
+        {"item": "Carhartt men's Paxton graphic sweatshirt", "price": "$40.19", "was": "$66.99"},
+        {"item": "Nike women's Studio Fleece oversized 1/4-zip cropped top", "price": "$56.25", "was": "$75"},
         {"item": "Owala FreeSip 32 oz bottle", "price": "$24.98", "was": "$34.99"},
-        {"item": "Select clearance (through Dec 20)", "price": "Extra 25% off", "was": null}
+        {"item": "YETI Rambler 16 oz stackable cup", "price": "$23.50", "was": "$33"}
       ],
-      "sources": [["dealnews", "https://www.dealnews.com/Dicks-Sporting-Goods-Hot-Holiday-Deals-Up-to-70-off-extra-25-off-clearance-free-shipping-w-49/22492971.html"], ["Dick's Sporting Goods (deals)", "https://www.dickssportinggoods.com/deals"], ["Dick's Sporting Goods (release)", "https://s205.q4cdn.com/510074553/files/doc_news/DICKS-Sporting-Goods-Announces-2026-Holiday-Deals-Gift-Shop-and-Black-Friday-Hours-2026.pdf"]]
+      "sources": [["Dick's Sporting Goods (This Week's Deals)", "https://www.dickssportinggoods.com/c/this-weeks-deals"], ["Dick's Sporting Goods (holiday)", "https://www.dickssportinggoods.com/s/holiday"], ["Dick's Sporting Goods (release)", "https://s205.q4cdn.com/510074553/files/doc_news/DICKS-Sporting-Goods-Announces-2026-Holiday-Deals-Gift-Shop-and-Black-Friday-Hours-2026.pdf"]]
     },
     {
       "store": "Academy Sports + Outdoors", "slug": "academy",
@@ -409,14 +420,14 @@
       "highlights": [
         {"item": "AirPods Pro 3 (Amazon)", "price": "$149", "was": "$249"},
         {"item": "AirPods 5 (Amazon)", "price": "$89", "was": "$129"},
+        {"item": "AirPods Max 2 (Amazon, Best Buy)", "price": "$399", "was": "$549"},
         {"item": "13-inch MacBook Air M5, 16GB/512GB (Amazon)", "price": "$999", "was": "$1,299"},
         {"item": "MacBook Neo, 256GB (Amazon)", "price": "$629", "was": "$699"},
         {"item": "Mac mini M6, 16GB/256GB (Amazon)", "price": "$779", "was": "$899"},
-        {"item": "11-inch iPad Air M4, 128GB (Amazon)", "price": "$599", "was": "$749"},
-        {"item": "Apple Watch SE 3, 40mm GPS (Amazon)", "price": "$179", "was": "Save $70"},
-        {"item": "AirTag 2, 1-pack (Amazon, Best Buy)", "price": "$23", "was": "$29"}
+        {"item": "Apple Watch Series 12, 42mm (Amazon)", "price": "$299", "was": "$399"},
+        {"item": "Apple Watch SE 3, 40mm GPS (Amazon)", "price": "$179", "was": "$249"}
       ],
-      "sources": [["Macworld", "https://www.macworld.com/article/541154/best-apple-deals.html"], ["9to5Mac", "https://9to5mac.com/2026/12/10/deals-m5-macbook-air-macbook-pro-airpods-ipad-air/"], ["MacRumors", "https://www.macrumors.com/2026/12/16/best-apple-deals-for-christmas/"]]
+      "sources": [["MacRumors", "https://www.macrumors.com/2026/12/18/best-apple-deals-of-the-week-12-18-26/"], ["9to5Mac", "https://9to5mac.com/2026/12/17/deals-apple-watch-series-12-macbook-air-airpods/"], ["MacRumors (Christmas)", "https://www.macrumors.com/2026/12/16/best-apple-deals-for-christmas/"]]
     },
     {
       "store": "Nordstrom & Nordstrom Rack", "slug": "nordstrom",
@@ -560,19 +571,21 @@
         {"name": "Today-only tee deal", "dates": "Nov 29 (today only)", "note": "Ended"},
         {"name": "Very Merry Gift Guide", "dates": "Live now (reported Dec 2026)", "note": "Gifts at $5, $10, $15 and $20+; end date not published"},
         {"name": "Big Jingle Jammie Sale", "dates": "Live now (reported Dec 2026)", "note": "Up to 73% off matching family pajamas; end date not published"},
-        {"name": "Let It Sale", "dates": "Live now (reported Dec 7, 2026)", "note": "50%–60% off almost everything, plus extra 10% off with code EXTRA (exclusions apply); end date not published"}
+        {"name": "Let It Sale", "dates": "Live now (reported Dec 7, 2026)", "note": "50%–60% off almost everything, plus extra 10% off with code EXTRA (exclusions apply); end date not published"},
+        {"name": "Last Minute Gifts", "dates": "Live now (reported Dec 2026)", "note": "Up to 75% off last-minute gifts, plus 50% off all activewear; end date not published"},
+        {"name": "Christmas shipping cutoff", "dates": "Dec 22, 12 p.m. PT", "note": "Order by then for delivery by Dec 24; shipping fees and restrictions apply"}
       ],
       "highlights": [
+        {"item": "Last-minute gifts", "price": "Up to 75% off", "was": null},
+        {"item": "All activewear", "price": "50% off", "was": null},
         {"item": "Almost everything (Let It Sale)", "price": "50%–60% off + extra 10% with code EXTRA", "was": null},
-        {"item": "Women's & men's sweaters", "price": "$12", "was": null},
-        {"item": "Girls' & boys' sweaters", "price": "$8", "was": null},
-        {"item": "Men's hoodie (Very Merry Gift Guide)", "price": "$16.49", "was": null},
-        {"item": "Matching family pajamas (Big Jingle Jammie Sale)", "price": "Up to 73% off", "was": null},
-        {"item": "Kids' pajama set (Big Jingle Jammie Sale)", "price": "$11.09", "was": null},
-        {"item": "Plaid flannel pajama pant set", "price": "$24.99", "was": "$49.99"},
-        {"item": "Chelsea boots", "price": "$27.49", "was": "$54.99"}
+        {"item": "Water-resistant puffer vest", "price": "$20", "was": "$50"},
+        {"item": "Shrunken wool-blend crew-neck sweater", "price": "$10", "was": "$39.99"},
+        {"item": "High-waisted SoComfy jogger sweatpants", "price": "$10", "was": "$36.99"},
+        {"item": "Men's Rotation Hoodie", "price": "$22", "was": "$45"},
+        {"item": "Men's Essential Crew-Neck Sweater", "price": "$20", "was": "$40"}
       ],
-      "sources": [["Old Navy", "https://oldnavy.gap.com/browse/todays-deals?cid=1183117"], ["dealnews", "https://www.dealnews.com/s362/Old-Navy/"], ["TODAY", "https://www.today.com/shop/old-navy-black-friday-2026-deals-rcna608642"]]
+      "sources": [["Old Navy (Today's Deals)", "https://oldnavy.gap.com/browse/todays-deals?cid=1183117"], ["dealnews", "https://www.dealnews.com/s362/Old-Navy/"], ["TODAY", "https://www.today.com/shop/old-navy-black-friday-2026-deals-rcna608642"]]
     },
     {
       "store": "Samsung", "slug": "samsung",
@@ -594,8 +607,9 @@
         {"item": "Galaxy S26 Ultra with trade-in", "price": "Up to $720 off", "was": null},
         {"item": "Galaxy Z Fold8 Ultra 256GB with trade-in + Verizon/AT&T plan", "price": "As low as $900", "was": null},
         {"item": "Galaxy Tab S12 Ultra 256GB with trade-in + code PAYPAL75", "price": "From $775", "was": "$1,400"},
+        {"item": "55\" M80H 4K Mini LED TV (through Dec 28)", "price": "$400", "was": "$600"},
+        {"item": "85\" M80H 4K Mini LED TV (through Dec 28)", "price": "$1,000", "was": "$1,600"},
         {"item": "65\" Micro RGB R95H TV", "price": "$2,500", "was": "$3,200"},
-        {"item": "85\" Micro RGB R95H TV", "price": "$5,500", "was": "$6,500"},
         {"item": "Samsung OLED TVs (through Dec 21)", "price": "Up to $1,200 off", "was": null}
       ],
       "sources": [["Samsung", "https://www.samsung.com/us/offer/holiday"], ["dealnews", "https://www.dealnews.com/Samsung-Holiday-2026-Sale-Up-to-1-200-off/22481807.html"], ["Samsung", "https://www.samsung.com/us/offer/cyber-week/"]]
@@ -613,14 +627,16 @@
         {"name": "Christmas shipping cutoff", "dates": "Dec 21, 11:59 p.m. PT", "note": "Order gifts by then to receive by Dec 24"}
       ],
       "highlights": [
-        {"item": "Softstreme High-Rise Pants", "price": "$49", "was": "$128"},
+        {"item": "Softstreme High-Rise Pant", "price": "$49", "was": "$128"},
         {"item": "Navigation Down Hoodie", "price": "$179", "was": "$298"},
-        {"item": "Pack It Down Jacket", "price": "$159", "was": "$268"},
-        {"item": "Define Jacket Nulu", "price": "$84", "was": "$128"},
-        {"item": "Energy Bra", "price": "$39", "was": "$58"},
-        {"item": "ABC WovenAir Pull-On Short 7\"", "price": "$29", "was": "$88"}
+        {"item": "Rain Rebel Waterproof Jacket", "price": "$149", "was": "$248"},
+        {"item": "Down for It All Jacket", "price": "$199", "was": "$268"},
+        {"item": "Dance Studio Mid-Rise Jogger Full Length", "price": "$49", "was": "$118"},
+        {"item": "Steady State Pullover Hoodie", "price": "$89", "was": "$128"},
+        {"item": "Swiftly Tech Cropped Short-Sleeve Shirt 2.0", "price": "$29", "was": "$68"},
+        {"item": "ABC WovenAir Pull-On Short 7\"", "price": "$44", "was": "$88"}
       ],
-      "sources": [["DealNews", "https://www.dealnews.com/lululemon-We-Made-Too-Much-Event-Up-to-67-off-free-shipping/22462039.html"], ["DealNews", "https://www.dealnews.com/lululemon-We-Made-Too-Much-Golf-Specials-Up-to-67-off-free-shipping/22473247.html"], ["TODAY", "https://www.today.com/shop/best-lululemon-cyber-monday-deals-2026-rcna607526"]]
+      "sources": [["lululemon", "https://shop.lululemon.com/c/sale"], ["DealNews", "https://www.dealnews.com/lululemon-We-Made-Too-Much-Event-Up-to-67-off-free-shipping/22462039.html"], ["DealNews", "https://www.dealnews.com/lululemon-We-Made-Too-Much-Golf-Specials-Up-to-67-off-free-shipping/22473247.html"]]
     },
     {
       "store": "HP", "slug": "hp",
