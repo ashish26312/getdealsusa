@@ -56,6 +56,8 @@
     {"match": "prd-3592654", "points": [["2026-10-28", 45.50]],
      "sources": ["kohls.com Mens Columbia Fleece listing, copy dated Oct 28, 2026 ($45.50 sale, orig. $65.00)"]},
     {"match": "aw3225dm/aw3225dm", "points": [["2026-10-26", 249.99]],
-     "sources": ["windowscentral.com Dell monitor price cuts, published Oct 26, 2026 (Alienware 32 AW3225DM $249.99 at Dell, was $299.99)"]}
+     "sources": ["windowscentral.com Dell monitor price cuts, published Oct 26, 2026 (Alienware 32 AW3225DM $249.99 at Dell, was $299.99)"]},
+    {"match": "prd-4438353", "points": [["2026-10-19", 199.99]],
+     "sources": ["kohls.com/product/prd-4438353 Ninja Foodi 8-qt DualZone page ($199.99 on record Oct 19, 2026; $179.99 sale Oct 7, 2026 with reg. $199.99)"]}
   ]
 }
